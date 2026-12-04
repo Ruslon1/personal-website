@@ -1,0 +1,219 @@
+{
+  "requirements": [
+    {
+      "id": "FR-01",
+      "description": "Owner introduction with accurate name and professional focus.",
+      "acceptance_id": "AC-01",
+      "acceptance": "Home contains the supplied name and a factual introduction.",
+      "test_id": "T01",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-02",
+      "description": "KBTU, Information Systems, course and previous school.",
+      "acceptance_id": "AC-02",
+      "acceptance": "Education contains KBTU, Information Systems, third year and school No. 48 in Karaganda.",
+      "test_id": "T02",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-03",
+      "description": "Selected learning portfolio with accurate course descriptions.",
+      "acceptance_id": "AC-03",
+      "acceptance": "Learning entries match courses in the CV without invented grades or subjects.",
+      "test_id": "T03",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-04",
+      "description": "Projects with sources and technologies.",
+      "acceptance_id": "AC-04",
+      "acceptance": "Four CV projects are shown with valid source URLs and team work is attributed.",
+      "test_id": "T04",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-05",
+      "description": "Work experience and achievements.",
+      "acceptance_id": "AC-05",
+      "acceptance": "Work history and published team games are represented accurately.",
+      "test_id": "T05",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-06",
+      "description": "Interests, extracurricular activity and future plans.",
+      "acceptance_id": "AC-06",
+      "acceptance": "Owner-approved interests and future plans replace all pending statements.",
+      "test_id": "T06",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-07",
+      "description": "Professional contact and short privacy statement.",
+      "acceptance_id": "AC-07",
+      "acceptance": "Approved email and professional profiles work and no phone or CV is public.",
+      "test_id": "T07",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-08",
+      "description": "Complete Russian, Kazakh and English content.",
+      "acceptance_id": "AC-08",
+      "acceptance": "Equivalent sections, labels, titles, descriptions and errors exist in all three locales.",
+      "test_id": "T08",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-09",
+      "description": "Language switching that preserves context.",
+      "acceptance_id": "AC-09",
+      "acceptance": "Switching from any section retains its anchor and loads the selected locale.",
+      "test_id": "T09",
+      "priority": "P0"
+    },
+    {
+      "id": "FR-10",
+      "description": "Responsive navigation and browser history.",
+      "acceptance_id": "AC-10",
+      "acceptance": "All section links and mobile menu actions work including Escape and history navigation.",
+      "test_id": "T10",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-01",
+      "description": "Responsive layout.",
+      "acceptance_id": "AC-11",
+      "acceptance": "At 375, 390, 768 and 1440 px no horizontal page overflow or clipped controls.",
+      "test_id": "T11",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-02",
+      "description": "Keyboard and assistive technology access.",
+      "acceptance_id": "AC-12",
+      "acceptance": "Skip link, landmarks, unique h1, logical headings, visible focus and labelled controls are present.",
+      "test_id": "T12",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-03",
+      "description": "Readable contrast and usability.",
+      "acceptance_id": "AC-13",
+      "acceptance": "Text contrast meets WCAG AA and one independent person completes four navigation tasks.",
+      "test_id": "T13",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-04",
+      "description": "Privacy and security.",
+      "acceptance_id": "AC-14",
+      "acceptance": "No secrets, private identifiers, forms, trackers or runtime third-party resources; HTTPS on hosting.",
+      "test_id": "T14",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-05",
+      "description": "Performance.",
+      "acceptance_id": "AC-15",
+      "acceptance": "Local production site is below 500 KB uncompressed and critical files are served successfully.",
+      "test_id": "T15",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-06",
+      "description": "Maintainability.",
+      "acceptance_id": "AC-16",
+      "acceptance": "Single content source, dependency-free build, README, AGENTS, editable diagrams and meaningful commits.",
+      "test_id": "T16",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-07",
+      "description": "Browser compatibility and resilience.",
+      "acceptance_id": "AC-17",
+      "acceptance": "Chromium and WebKit pass core flows; content and language navigation work without JavaScript.",
+      "test_id": "T17",
+      "priority": "P0"
+    },
+    {
+      "id": "NFR-08",
+      "description": "Launch dependability.",
+      "acceptance_id": "AC-18",
+      "acceptance": "Hosted HTTPS pages, locale assets and a meaningful not-found page are checked; release is archived.",
+      "test_id": "T18",
+      "priority": "P0"
+    }
+  ],
+  "user_stories": [
+    {
+      "id": "US-01",
+      "story": "As a visitor, I want to understand the owner’s background.",
+      "given": "I open the home page",
+      "when": "I read the introduction and education",
+      "then": "I see the supplied identity and verified education",
+      "acceptance_ids": [
+        "AC-01",
+        "AC-02"
+      ]
+    },
+    {
+      "id": "US-02",
+      "story": "As a reviewer, I want evidence of skills.",
+      "given": "I am on the projects section",
+      "when": "I open a project source",
+      "then": "I reach the corresponding public CV evidence",
+      "acceptance_ids": [
+        "AC-03",
+        "AC-04",
+        "AC-05"
+      ]
+    },
+    {
+      "id": "US-03",
+      "story": "As a visitor, I want to read in my language.",
+      "given": "I am reading any section",
+      "when": "I select RU, KK or EN",
+      "then": "the same section loads in the chosen language",
+      "acceptance_ids": [
+        "AC-08",
+        "AC-09"
+      ]
+    },
+    {
+      "id": "US-04",
+      "story": "As a mobile visitor, I want easy navigation.",
+      "given": "I use a narrow viewport",
+      "when": "I open the menu and choose a section",
+      "then": "the menu closes and the section remains visible",
+      "acceptance_ids": [
+        "AC-10",
+        "AC-11"
+      ]
+    },
+    {
+      "id": "US-05",
+      "story": "As a keyboard user, I want accessible content.",
+      "given": "I navigate without a mouse",
+      "when": "I use Tab, Enter and Escape",
+      "then": "all controls work and focus remains visible",
+      "acceptance_ids": [
+        "AC-12",
+        "AC-13",
+        "AC-17"
+      ]
+    },
+    {
+      "id": "US-06",
+      "story": "As a potential collaborator, I want safe contact and future direction.",
+      "given": "I read the public portfolio",
+      "when": "I inspect plans and contact",
+      "then": "I see approved plans, a contact link and privacy information",
+      "acceptance_ids": [
+        "AC-06",
+        "AC-07",
+        "AC-14"
+      ]
+    }
+  ]
+}

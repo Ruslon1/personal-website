@@ -1,0 +1,10 @@
+flowchart LR
+    Content[Profile and translations JSON] --> Builder[Python static builder]
+    Builder --> RU[Russian HTML]
+    Builder --> EN[English HTML]
+    Builder --> KK[Kazakh HTML]
+    RU --> Host[InfinityFree static hosting]
+    EN --> Host
+    KK --> Host
+    Assets[Shared CSS and JavaScript] --> Host
+    Visitor[Visitor browser] -->|HTTPS| Host

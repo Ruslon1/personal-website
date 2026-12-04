@@ -1,0 +1,10 @@
+PROJECT: Ruslan Rakhimov personal website / TSIS 01
+STATUS: Local development. Not a submitted release.
+PUBLIC HTTPS URL: Pending InfinityFree deployment.
+FINAL RELEASE COMMIT: Pending final release.
+LAUNCH DATE: Not launched.
+LOGIN: Not implemented and not required. No credentials are provided.
+KNOWN LIMITATIONS: Owner content and Kazakh review, teacher checkpoints,
+human usability evidence, complete six AI exchanges and hosted testing are pending.
+LOCAL PREVIEW: Build and serve 02_Source/site according to its README.md.
+Do not submit this draft as if deployment and supervision were completed.
