@@ -1,0 +1,577 @@
+{
+  "common": {
+    "name": "Ruslan Rakhimov",
+    "approved": false,
+    "email": "rrakhimov06@gmail.com",
+    "links": {
+      "github": "https://github.com/Ruslon1",
+      "linkedin": "https://linkedin.com/in/ruslon"
+    },
+    "project_links": [
+      [
+        [
+          "GitHub",
+          "https://github.com/Ruslon1/kk-ru"
+        ],
+        [
+          "Hugging Face",
+          "https://huggingface.co/rruslan1/Audar-202M-KK-RU"
+        ]
+      ],
+      [
+        [
+          "GitHub",
+          "https://github.com/Ruslon1/SentimentRank"
+        ]
+      ],
+      [
+        [
+          "GitHub",
+          "https://github.com/Ruslon1/car-listing-visual-verification"
+        ]
+      ],
+      [
+        [
+          "Demo",
+          "https://true-bots.com/demos/kart-racing"
+        ]
+      ]
+    ],
+    "project_stacks": [
+      "PyTorch / DDP / CUDA",
+      "Python / scikit-learn / TF-IDF",
+      "PyTorch / ResNet50 / FastAPI",
+      "Unity / ML-Agents / PPO"
+    ],
+    "project_names": [
+      "Audar",
+      "SentimentRank",
+      "Car Listing Verification",
+      "ML Kart Racing"
+    ],
+    "skills": [
+      "Python",
+      "C#",
+      "SQL",
+      "PyTorch",
+      "Transformers",
+      "NLP",
+      "Computer Vision",
+      "Reinforcement Learning",
+      "FastAPI",
+      "Docker",
+      "Unity",
+      "PostgreSQL"
+    ],
+    "open_items": [
+      "Owner review of content and public contacts",
+      "Kazakh translation review",
+      "Hobbies and extracurricular activities",
+      "Future study or career plans",
+      "Third-year / CV date discrepancy"
+    ]
+  },
+  "locales": {
+    "ru": {
+      "meta": {
+        "title": "Ruslan Rakhimov — ML Engineer и разработчик",
+        "description": "Персональный сайт Руслана Рахимова: Information Systems в KBTU, машинное обучение, NLP и разработка игр."
+      },
+      "nav": {
+        "education": "Образование",
+        "projects": "Проекты",
+        "experience": "Опыт",
+        "about": "Обо мне",
+        "contact": "Контакты"
+      },
+      "ui": {
+        "skip": "Перейти к содержимому",
+        "menu": "Меню",
+        "close": "Закрыть меню",
+        "language": "Язык сайта",
+        "home": "На главную",
+        "back": "Наверх",
+        "draft": "Версия для согласования",
+        "open": "Открыть",
+        "source": "Источник",
+        "not_found": "Страница не найдена",
+        "not_found_text": "Проверьте адрес или вернитесь на главную страницу."
+      },
+      "hero": {
+        "eyebrow": "ML ENGINEER / SOFTWARE ENGINEER",
+        "title": "Ruslan\nRakhimov.",
+        "intro": "Разрабатываю языковые модели и прикладные ML-системы. До этого создавал многопользовательские игры.",
+        "primary": "Смотреть проекты",
+        "secondary": "Связаться",
+        "location": "KBTU · Information Systems · 3 курс",
+        "note": "Языки, данные и работающий код.",
+        "research": "В ФОКУСЕ",
+        "field": "Машинный перевод",
+        "model": "параметров",
+        "pair": "казахский → русский",
+        "caption": "Audar — Transformer, обученный с нуля",
+        "scroll": "Дальше — подробнее"
+      },
+      "education": {
+        "label": "01 / ОБРАЗОВАНИЕ",
+        "title": "От основ\nк практике.",
+        "intro": "Образование и выбранные курсы, на которых строится моя работа.",
+        "university": "Казахстанско-Британский технический университет",
+        "degree": "Information Systems",
+        "year": "3 курс · Алматы, Казахстан",
+        "school_label": "ДО УНИВЕРСИТЕТА",
+        "school": "Школа №48",
+        "school_place": "Караганда, Казахстан",
+        "learning": "Выбранные курсы",
+        "courses": [
+          {
+            "name": "Machine Learning",
+            "source": "girafe-ai / МФТИ · 2025",
+            "description": "Курс по машинному обучению, указанный в CV."
+          },
+          {
+            "name": "ML System Design",
+            "source": "KBTU · 2026",
+            "description": "Курс по проектированию ML-систем, указанный в CV."
+          },
+          {
+            "name": "Natural Language Processing",
+            "source": "girafe-ai / МФТИ · 2026",
+            "description": "Курс по обработке естественного языка, указанный в CV."
+          },
+          {
+            "name": "Architecture Unity Games",
+            "source": "2023",
+            "description": "Курс по архитектуре игр на Unity, указанный в CV."
+          }
+        ]
+      },
+      "projects": {
+        "label": "02 / ПРОЕКТЫ",
+        "title": "Идеи, которые\nстали кодом.",
+        "intro": "От машинного перевода до компьютерного зрения и обучения с подкреплением. Показатели приведены по моему CV.",
+        "items": [
+          {
+            "category": "NLP / МАШИННЫЙ ПЕРЕВОД",
+            "date": "Сентябрь — ноябрь 2026",
+            "description": "Transformer encoder–decoder на 202 млн параметров для перевода с казахского на русский, обученный с нуля. Полный цикл подготовки данных, обучения и оценки.",
+            "metric": "20.14 BLEU",
+            "detail": "FLORES+ devtest · 46.48 chrF++"
+          },
+          {
+            "category": "NLP / РАНЖИРОВАНИЕ",
+            "date": "Май 2026",
+            "description": "NLP-пайплайн для отзывов Kaspi.kz: сбор и очистка данных, прогноз оценки, оценка подозрительных отзывов и ранжирование товаров.",
+            "metric": "684",
+            "detail": "товара в итоговом ранжировании"
+          },
+          {
+            "category": "COMPUTER VISION",
+            "date": "Февраль 2026",
+            "description": "Проверка фотографий автомобилей: датасет на 99 классов, ResNet50, детекция YOLOv8 и сервис инференса на FastAPI.",
+            "metric": "0.9283",
+            "detail": "test accuracy · 0.9208 macro-F1"
+          },
+          {
+            "category": "REINFORCEMENT LEARNING",
+            "date": "Март — апрель 2025",
+            "description": "Гоночная среда для PPO: пространства наблюдений и действий, reward shaping, curriculum learning и анализ поведения агента.",
+            "metric": "PPO",
+            "detail": "непрерывное управление в Unity"
+          }
+        ]
+      },
+      "experience": {
+        "label": "03 / ОПЫТ",
+        "title": "Разработка\nв реальных командах.",
+        "intro": "Работал с ML-средами и игровыми системами. Две игры вышли в Steam в составе команд разработки.",
+        "items": [
+          {
+            "company": "True Bots",
+            "role": "ML Engineer",
+            "period": "Март 2024 — сентябрь 2025",
+            "text": "Разрабатывал ML-среды для гоночных и shooter-задач на PPO и Unity ML-Agents. Создавал адаптивные системы обучения и мониторинг через TensorBoard.",
+            "link": "https://true-bots.com/demos/kart-racing",
+            "link_label": "Техническая демонстрация"
+          },
+          {
+            "company": "Hagaki Party",
+            "role": "Software Engineer",
+            "period": "Август 2023 — март 2024",
+            "text": "Участвовал в разработке Ways: gameplay, multiplayer, инвентарь, крафт, сохранения и AI-системы. Игра выпущена командой в Steam.",
+            "link": "https://store.steampowered.com/app/2433680/Ways/",
+            "link_label": "Ways в Steam"
+          },
+          {
+            "company": "Garden of Dreams",
+            "role": "Software Engineer",
+            "period": "Май — август 2023",
+            "text": "Работал над многопользовательскими игровыми системами и кроссплатформенным интерфейсом Up or Lava. Игра выпущена командой в Steam.",
+            "link": "https://store.steampowered.com/app/2549580/Up_or_Lava/",
+            "link_label": "Up or Lava в Steam"
+          }
+        ]
+      },
+      "about": {
+        "label": "04 / ОБО МНЕ",
+        "title": "На пересечении\nML и software engineering.",
+        "text": "Мои проекты объединяют NLP, компьютерное зрение и обучение с подкреплением. Опыт в Unity помогает смотреть на модели как на часть работающей системы.",
+        "skills": "Инструменты и направления",
+        "languages": "Русский — родной. Английский — Upper Intermediate.",
+        "personal_title": "Вне работы и учёбы",
+        "personal": "Личные увлечения и внеучебная деятельность будут добавлены после уточнения.",
+        "achievement_title": "Что уже сделано",
+        "achievement": "Обученная с нуля модель Audar, публичная ML-демонстрация и участие в выпуске Ways и Up or Lava.",
+        "plans_title": "Что дальше",
+        "plans": "Раздел о дальнейшей учёбе и карьерных планах ожидает моего уточнения."
+      },
+      "contact": {
+        "label": "05 / КОНТАКТЫ",
+        "title": "Давайте\nна связи.",
+        "text": "Для вопросов о проектах и профессионального общения.",
+        "email": "Написать на email",
+        "privacy_title": "О приватности",
+        "privacy": "На этом сайте нет форм, аналитики и cookies. Сообщения отправляются через выбранный вами сервис. Хостинг может вести технические журналы, а внешние сайты используют собственные политики приватности."
+      },
+      "footer": {
+        "name": "Ruslan Rakhimov",
+        "note": "Личный сайт · 2026",
+        "built": "Без трекеров. С вниманием к деталям."
+      }
+    },
+    "en": {
+      "meta": {
+        "title": "Ruslan Rakhimov — ML Engineer & Software Engineer",
+        "description": "Ruslan Rakhimov’s personal website: Information Systems at KBTU, machine learning, NLP and game development."
+      },
+      "nav": {
+        "education": "Education",
+        "projects": "Projects",
+        "experience": "Experience",
+        "about": "About",
+        "contact": "Contact"
+      },
+      "ui": {
+        "skip": "Skip to content",
+        "menu": "Menu",
+        "close": "Close menu",
+        "language": "Website language",
+        "home": "Home",
+        "back": "Back to top",
+        "draft": "Content review draft",
+        "open": "Open",
+        "source": "Source",
+        "not_found": "Page not found",
+        "not_found_text": "Check the address or return to the home page."
+      },
+      "hero": {
+        "eyebrow": "ML ENGINEER / SOFTWARE ENGINEER",
+        "title": "Ruslan\nRakhimov.",
+        "intro": "I build language models and applied ML systems, with a background in multiplayer game development.",
+        "primary": "Explore projects",
+        "secondary": "Get in touch",
+        "location": "KBTU · Information Systems · Year 3",
+        "note": "Language, data and working software.",
+        "research": "CURRENT FOCUS",
+        "field": "Machine translation",
+        "model": "parameters",
+        "pair": "Kazakh → Russian",
+        "caption": "Audar — a Transformer trained from scratch",
+        "scroll": "A little more about me"
+      },
+      "education": {
+        "label": "01 / EDUCATION",
+        "title": "Foundations\ninto practice.",
+        "intro": "My education and selected courses behind the work.",
+        "university": "Kazakh-British Technical University",
+        "degree": "Information Systems",
+        "year": "Year 3 · Almaty, Kazakhstan",
+        "school_label": "BEFORE UNIVERSITY",
+        "school": "School No. 48",
+        "school_place": "Karaganda, Kazakhstan",
+        "learning": "Selected learning",
+        "courses": [
+          {
+            "name": "Machine Learning",
+            "source": "girafe-ai / MIPT · 2025",
+            "description": "Machine learning course listed in my CV."
+          },
+          {
+            "name": "ML System Design",
+            "source": "KBTU · 2026",
+            "description": "ML systems design course listed in my CV."
+          },
+          {
+            "name": "Natural Language Processing",
+            "source": "girafe-ai / MIPT · 2026",
+            "description": "Natural language processing course listed in my CV."
+          },
+          {
+            "name": "Architecture Unity Games",
+            "source": "2023",
+            "description": "Unity game architecture course listed in my CV."
+          }
+        ]
+      },
+      "projects": {
+        "label": "02 / PROJECTS",
+        "title": "Ideas,\nput into code.",
+        "intro": "Machine translation, computer vision and reinforcement learning. Performance figures are as reported in my CV.",
+        "items": [
+          {
+            "category": "NLP / MACHINE TRANSLATION",
+            "date": "September – November 2026",
+            "description": "A 202M-parameter Transformer encoder–decoder trained from scratch for Kazakh-to-Russian translation, with a complete data, training and evaluation pipeline.",
+            "metric": "20.14 BLEU",
+            "detail": "FLORES+ devtest · 46.48 chrF++"
+          },
+          {
+            "category": "NLP / RANKING",
+            "date": "May 2026",
+            "description": "An NLP pipeline for Kaspi.kz reviews covering scraping, preprocessing, star prediction, suspicious-review scoring and product ranking.",
+            "metric": "684",
+            "detail": "products in the final ranking"
+          },
+          {
+            "category": "COMPUTER VISION",
+            "date": "February 2026",
+            "description": "Car photo verification with a 99-class dataset, ResNet50 classification, YOLOv8 detection and a FastAPI inference service.",
+            "metric": "0.9283",
+            "detail": "test accuracy · 0.9208 macro-F1"
+          },
+          {
+            "category": "REINFORCEMENT LEARNING",
+            "date": "March – April 2025",
+            "description": "A PPO racing environment with observation and action spaces, reward shaping, curriculum learning and analysis of agent behaviour.",
+            "metric": "PPO",
+            "detail": "continuous control in Unity"
+          }
+        ]
+      },
+      "experience": {
+        "label": "03 / EXPERIENCE",
+        "title": "Software built\nwith real teams.",
+        "intro": "ML environments and gameplay systems. Two games released on Steam as part of development teams.",
+        "items": [
+          {
+            "company": "True Bots",
+            "role": "ML Engineer",
+            "period": "March 2024 – September 2025",
+            "text": "Developed racing and shooter ML training environments with PPO and Unity ML-Agents, adaptive training systems and TensorBoard performance monitoring.",
+            "link": "https://true-bots.com/demos/kart-racing",
+            "link_label": "Technical demo"
+          },
+          {
+            "company": "Hagaki Party",
+            "role": "Software Engineer",
+            "period": "August 2023 – March 2024",
+            "text": "Contributed gameplay, multiplayer, inventory, crafting, persistence and AI systems to Ways, released by the team on Steam.",
+            "link": "https://store.steampowered.com/app/2433680/Ways/",
+            "link_label": "Ways on Steam"
+          },
+          {
+            "company": "Garden of Dreams",
+            "role": "Software Engineer",
+            "period": "May – August 2023",
+            "text": "Developed multiplayer gameplay systems and cross-platform UI for Up or Lava, released by the team on Steam.",
+            "link": "https://store.steampowered.com/app/2549580/Up_or_Lava/",
+            "link_label": "Up or Lava on Steam"
+          }
+        ]
+      },
+      "about": {
+        "label": "04 / ABOUT",
+        "title": "Where ML meets\nsoftware engineering.",
+        "text": "My projects span NLP, computer vision and reinforcement learning. Experience in Unity helps me think of models as part of working software.",
+        "skills": "Tools and areas",
+        "languages": "Russian: native. English: Upper Intermediate.",
+        "personal_title": "Beyond work and study",
+        "personal": "Personal hobbies and extracurricular activities will be added after clarification.",
+        "achievement_title": "Work so far",
+        "achievement": "The Audar model trained from scratch, a public ML demo and contributions to the releases of Ways and Up or Lava.",
+        "plans_title": "What comes next",
+        "plans": "Further study and career plans are awaiting my clarification."
+      },
+      "contact": {
+        "label": "05 / CONTACT",
+        "title": "Let’s\nkeep in touch.",
+        "text": "For questions about projects and professional conversations.",
+        "email": "Send an email",
+        "privacy_title": "Privacy",
+        "privacy": "This website has no forms, analytics or cookies. Messages are sent through the service you choose. Hosting may keep technical access logs, and external websites have their own privacy policies."
+      },
+      "footer": {
+        "name": "Ruslan Rakhimov",
+        "note": "Personal website · 2026",
+        "built": "No trackers. Attention to detail."
+      }
+    },
+    "kk": {
+      "meta": {
+        "title": "Ruslan Rakhimov — ML инженері және бағдарламалық жасақтама әзірлеушісі",
+        "description": "Руслан Рахимовтың жеке сайты: ҚБТУ-дағы Information Systems, машиналық оқыту, NLP және ойын әзірлеу."
+      },
+      "nav": {
+        "education": "Білім",
+        "projects": "Жобалар",
+        "experience": "Тәжірибе",
+        "about": "Өзім туралы",
+        "contact": "Байланыс"
+      },
+      "ui": {
+        "skip": "Негізгі мазмұнға өту",
+        "menu": "Мәзір",
+        "close": "Мәзірді жабу",
+        "language": "Сайт тілі",
+        "home": "Басты бет",
+        "back": "Жоғарыға",
+        "draft": "Мазмұны тексеріліп жатқан нұсқа",
+        "open": "Ашу",
+        "source": "Дереккөз",
+        "not_found": "Бет табылмады",
+        "not_found_text": "Мекенжайды тексеріңіз немесе басты бетке оралыңыз."
+      },
+      "hero": {
+        "eyebrow": "ML ENGINEER / SOFTWARE ENGINEER",
+        "title": "Ruslan\nRakhimov.",
+        "intro": "Тілдік модельдер мен қолданбалы ML жүйелерін әзірлеймін. Бұған дейін көп ойыншыға арналған ойындар жасаумен айналыстым.",
+        "primary": "Жобаларды көру",
+        "secondary": "Байланысу",
+        "location": "ҚБТУ · Information Systems · 3-курс",
+        "note": "Тіл, деректер және жұмыс істейтін код.",
+        "research": "НАЗАРДА",
+        "field": "Машиналық аударма",
+        "model": "параметр",
+        "pair": "қазақша → орысша",
+        "caption": "Audar — нөлден оқытылған Transformer",
+        "scroll": "Мен туралы толығырақ"
+      },
+      "education": {
+        "label": "01 / БІЛІМ",
+        "title": "Негізден\nтәжірибеге.",
+        "intro": "Жұмысымның негізін құрайтын білім мен таңдалған курстар.",
+        "university": "Қазақстан-Британ техникалық университеті",
+        "degree": "Information Systems",
+        "year": "3-курс · Алматы, Қазақстан",
+        "school_label": "УНИВЕРСИТЕТКЕ ДЕЙІН",
+        "school": "№48 мектеп",
+        "school_place": "Қарағанды, Қазақстан",
+        "learning": "Таңдалған курстар",
+        "courses": [
+          {
+            "name": "Machine Learning",
+            "source": "girafe-ai / МФТИ · 2025",
+            "description": "Түйіндемеде көрсетілген машиналық оқыту курсы."
+          },
+          {
+            "name": "ML System Design",
+            "source": "ҚБТУ · 2026",
+            "description": "Түйіндемеде көрсетілген ML жүйелерін жобалау курсы."
+          },
+          {
+            "name": "Natural Language Processing",
+            "source": "girafe-ai / МФТИ · 2026",
+            "description": "Түйіндемеде көрсетілген табиғи тілді өңдеу курсы."
+          },
+          {
+            "name": "Architecture Unity Games",
+            "source": "2023",
+            "description": "Түйіндемеде көрсетілген Unity ойындарының архитектурасы курсы."
+          }
+        ]
+      },
+      "projects": {
+        "label": "02 / ЖОБАЛАР",
+        "title": "Кодқа айналған\nидеялар.",
+        "intro": "Машиналық аударма, компьютерлік көру және нығайтпалы оқыту. Нәтиже көрсеткіштері түйіндемеден алынған.",
+        "items": [
+          {
+            "category": "NLP / МАШИНАЛЫҚ АУДАРМА",
+            "date": "Қыркүйек – қараша 2026",
+            "description": "Қазақшадан орысшаға аударуға арналған, нөлден оқытылған 202 млн параметрлі Transformer encoder–decoder. Деректерді дайындау, оқыту және бағалаудың толық құбыры.",
+            "metric": "20.14 BLEU",
+            "detail": "FLORES+ devtest · 46.48 chrF++"
+          },
+          {
+            "category": "NLP / РАНЖИРЛЕУ",
+            "date": "Мамыр 2026",
+            "description": "Kaspi.kz пікірлеріне арналған NLP құбыры: деректерді жинау және тазалау, жұлдыздық бағаны болжау, күмәнді пікірлерді бағалау және тауарларды ранжирлеу.",
+            "metric": "684",
+            "detail": "қорытынды рейтингтегі тауар"
+          },
+          {
+            "category": "КОМПЬЮТЕРЛІК КӨРУ",
+            "date": "Ақпан 2026",
+            "description": "Көлік фотоларын тексеру: 99 класты деректер жиыны, ResNet50 жіктеуіші, YOLOv8 детекторы және FastAPI инференс сервисі.",
+            "metric": "0.9283",
+            "detail": "test accuracy · 0.9208 macro-F1"
+          },
+          {
+            "category": "НЫҒАЙТПАЛЫ ОҚЫТУ",
+            "date": "Наурыз – сәуір 2025",
+            "description": "PPO үшін жарыс ортасы: бақылау және әрекет кеңістіктері, reward shaping, curriculum learning және агенттің әрекетін талдау.",
+            "metric": "PPO",
+            "detail": "Unity ортасындағы үздіксіз басқару"
+          }
+        ]
+      },
+      "experience": {
+        "label": "03 / ТӘЖІРИБЕ",
+        "title": "Нақты командалармен\nәзірлеу тәжірибесі.",
+        "intro": "ML орталары мен ойын жүйелерін әзірледім. Әзірлеу командаларының құрамында Steam-де екі ойын шығаруға қатыстым.",
+        "items": [
+          {
+            "company": "True Bots",
+            "role": "ML Engineer",
+            "period": "Наурыз 2024 – қыркүйек 2025",
+            "text": "PPO және Unity ML-Agents арқылы жарыс пен shooter тапсырмаларына арналған ML оқыту орталарын әзірледім. Бейімделетін оқыту жүйелері мен TensorBoard мониторингін жасадым.",
+            "link": "https://true-bots.com/demos/kart-racing",
+            "link_label": "Техникалық демо"
+          },
+          {
+            "company": "Hagaki Party",
+            "role": "Software Engineer",
+            "period": "Тамыз 2023 – наурыз 2024",
+            "text": "Ways ойынында gameplay, multiplayer, инвентарь, crafting, сақтау және AI жүйелерін әзірлеуге қатыстым. Команда ойынды Steam-де шығарды.",
+            "link": "https://store.steampowered.com/app/2433680/Ways/",
+            "link_label": "Steam-дегі Ways"
+          },
+          {
+            "company": "Garden of Dreams",
+            "role": "Software Engineer",
+            "period": "Мамыр – тамыз 2023",
+            "text": "Up or Lava ойынының көп ойыншыға арналған жүйелері мен кроссплатформалық интерфейсін әзірледім. Команда ойынды Steam-де шығарды.",
+            "link": "https://store.steampowered.com/app/2549580/Up_or_Lava/",
+            "link_label": "Steam-дегі Up or Lava"
+          }
+        ]
+      },
+      "about": {
+        "label": "04 / ӨЗІМ ТУРАЛЫ",
+        "title": "ML мен бағдарламалық\nинженерия тоғысында.",
+        "text": "Жобаларым NLP, компьютерлік көру және нығайтпалы оқытуды қамтиды. Unity тәжірибесі модельдерді жұмыс істейтін жүйенің бір бөлігі ретінде қарастыруға көмектеседі.",
+        "skills": "Құралдар мен бағыттар",
+        "languages": "Орыс тілі — ана тілім. Ағылшын тілі — Upper Intermediate.",
+        "personal_title": "Жұмыс пен оқудан тыс",
+        "personal": "Жеке қызығушылықтар мен оқудан тыс іс-шаралар нақтыланғаннан кейін қосылады.",
+        "achievement_title": "Орындалған жұмыстар",
+        "achievement": "Нөлден оқытылған Audar моделі, ашық ML демосы және Ways пен Up or Lava ойындарын шығаруға қатысу.",
+        "plans_title": "Алдағы жоспарлар",
+        "plans": "Әрі қарайғы оқу мен мансап жоспарлары туралы бөлім нақтылауды күтуде."
+      },
+      "contact": {
+        "label": "05 / БАЙЛАНЫС",
+        "title": "Байланыста\nболайық.",
+        "text": "Жобалар туралы сұрақтар мен кәсіби қарым-қатынас үшін.",
+        "email": "Email жіберу",
+        "privacy_title": "Құпиялық",
+        "privacy": "Бұл сайтта формалар, аналитика және cookies жоқ. Хабарлар сіз таңдаған сервис арқылы жіберіледі. Хостинг техникалық журналдарды сақтауы мүмкін, ал сыртқы сайттардың өз құпиялық саясаттары бар."
+      },
+      "footer": {
+        "name": "Ruslan Rakhimov",
+        "note": "Жеке сайт · 2026",
+        "built": "Трекерлерсіз. Әр бөлшекке мән беремін."
+      }
+    }
+  }
+}

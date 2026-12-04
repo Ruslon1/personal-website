@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ruslan Rakhimov’s personal website: Information Systems at KBTU, machine learning, NLP and game development.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f7f2">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Ruslan Rakhimov — ML Engineer &amp; Software Engineer</title>
+  <link rel="alternate" hreflang="ru" href="../index.html"><link rel="alternate" hreflang="kk" href="../kk/index.html"><link rel="alternate" hreflang="en" href="../en/index.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="wordmark" href="#home" aria-label="Ruslan Rakhimov — Home"><span class="monogram" aria-hidden="true">rr.</span><span>ruslan rakhimov<span class="wordmark-dot">.</span></span></a>
+      <nav class="main-nav" id="main-navigation" aria-label="Menu"><a href="#education">Education</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <nav class="language-switch" aria-label="Website language"><a href="../index.html" lang="ru" hreflang="ru" aria-label="Русский" data-language="ru">RU</a><a href="../kk/index.html" lang="kk" hreflang="kk" aria-label="Қазақша" data-language="kk">KK</a><a href="../en/index.html" lang="en" hreflang="en" aria-label="English" data-language="en" aria-current="page">EN</a></nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-open-label="Menu" data-close-label="Close menu" hidden><span class="menu-label">Menu</span><span class="menu-icon" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow hero-role">ML ENGINEER / SOFTWARE ENGINEER</p><h1 id="hero-title">Ruslan<br>Rakhimov.</h1><p class="hero-intro">I build language models and applied ML systems, with a background in multiplayer game development.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#projects">Explore projects<span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#contact">Get in touch<span aria-hidden="true">↗</span></a></div>
+      <p class="hero-location"><span class="small-square" aria-hidden="true"></span>KBTU · Information Systems · Year 3</p><p class="draft-note">Content review draft</p></div>
+      <div class="hero-visual" aria-hidden="true"><div class="visual-top"><span>CURRENT FOCUS</span><span>2026 / 01</span></div><p class="visual-field">Machine translation</p><div class="translation-art"><span class="language-letter letter-kk">Қ</span><span class="art-connector">↗</span><span class="language-letter letter-ru">Я</span></div><div class="model-stat"><strong>202<span>M</span></strong><span>parameters</span></div><div class="visual-bottom"><strong>Kazakh → Russian</strong><p>Audar — a Transformer trained from scratch</p></div><span class="visual-registration">RR—001</span></div>
+      <div class="hero-foot"><span>Language, data and working software.</span><a href="#education">A little more about me<span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section class="section education-section" id="education"><div class="container"><div class="section-heading"><p class="eyebrow">01 / EDUCATION</p><h2>Foundations<br>into practice.</h2><p class="section-intro">My education and selected courses behind the work.</p></div><div class="education-grid"><div class="education-profile"><div class="university-mark" aria-hidden="true">KBTU<span>EDUCATION</span></div><h3>Kazakh-British Technical University</h3><p class="degree">Information Systems</p><p>Year 3 · Almaty, Kazakhstan</p><div class="school"><p class="eyebrow">BEFORE UNIVERSITY</p><h3>School No. 48</h3><p>Karaganda, Kazakhstan</p></div></div><div class="learning"><h3>Selected learning</h3><ul class="course-list"><li><div><h4>Machine Learning</h4><p>Machine learning course listed in my CV.</p></div><span class="course-source">girafe-ai / MIPT · 2025</span></li><li><div><h4>ML System Design</h4><p>ML systems design course listed in my CV.</p></div><span class="course-source">KBTU · 2026</span></li><li><div><h4>Natural Language Processing</h4><p>Natural language processing course listed in my CV.</p></div><span class="course-source">girafe-ai / MIPT · 2026</span></li><li><div><h4>Architecture Unity Games</h4><p>Unity game architecture course listed in my CV.</p></div><span class="course-source">2023</span></li></ul></div></div></div></section>
+    <section class="section projects-section" id="projects"><div class="container"><div class="section-heading"><p class="eyebrow">02 / PROJECTS</p><h2>Ideas,<br>put into code.</h2><p class="section-intro">Machine translation, computer vision and reinforcement learning. Performance figures are as reported in my CV.</p></div><div class="project-grid"><article class="project-card project-1">
+          <div class="project-top"><span class="eyebrow">NLP / MACHINE TRANSLATION</span><span class="project-index">01</span></div>
+          <h3>Audar</h3>
+          <p class="project-description">A 202M-parameter Transformer encoder–decoder trained from scratch for Kazakh-to-Russian translation, with a complete data, training and evaluation pipeline.</p>
+          <div class="project-result"><strong>20.14 BLEU</strong><span>FLORES+ devtest · 46.48 chrF++</span></div>
+          <p class="stack">PyTorch / DDP / CUDA</p>
+          <div class="project-bottom"><span>September – November 2026</span><div class="project-links"><a class="text-link" href="https://github.com/Ruslon1/kk-ru">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://huggingface.co/rruslan1/Audar-202M-KK-RU">Hugging Face <span aria-hidden="true">↗</span></a></div></div>
+        </article><article class="project-card project-2">
+          <div class="project-top"><span class="eyebrow">NLP / RANKING</span><span class="project-index">02</span></div>
+          <h3>SentimentRank</h3>
+          <p class="project-description">An NLP pipeline for Kaspi.kz reviews covering scraping, preprocessing, star prediction, suspicious-review scoring and product ranking.</p>
+          <div class="project-result"><strong>684</strong><span>products in the final ranking</span></div>
+          <p class="stack">Python / scikit-learn / TF-IDF</p>
+          <div class="project-bottom"><span>May 2026</span><div class="project-links"><a class="text-link" href="https://github.com/Ruslon1/SentimentRank">GitHub <span aria-hidden="true">↗</span></a></div></div>
+        </article><article class="project-card project-3">
+          <div class="project-top"><span class="eyebrow">COMPUTER VISION</span><span class="project-index">03</span></div>
+          <h3>Car Listing Verification</h3>
+          <p class="project-description">Car photo verification with a 99-class dataset, ResNet50 classification, YOLOv8 detection and a FastAPI inference service.</p>
+          <div class="project-result"><strong>0.9283</strong><span>test accuracy · 0.9208 macro-F1</span></div>
+          <p class="stack">PyTorch / ResNet50 / FastAPI</p>
+          <div class="project-bottom"><span>February 2026</span><div class="project-links"><a class="text-link" href="https://github.com/Ruslon1/car-listing-visual-verification">GitHub <span aria-hidden="true">↗</span></a></div></div>
+        </article><article class="project-card project-4">
+          <div class="project-top"><span class="eyebrow">REINFORCEMENT LEARNING</span><span class="project-index">04</span></div>
+          <h3>ML Kart Racing</h3>
+          <p class="project-description">A PPO racing environment with observation and action spaces, reward shaping, curriculum learning and analysis of agent behaviour.</p>
+          <div class="project-result"><strong>PPO</strong><span>continuous control in Unity</span></div>
+          <p class="stack">Unity / ML-Agents / PPO</p>
+          <div class="project-bottom"><span>March – April 2025</span><div class="project-links"><a class="text-link" href="https://true-bots.com/demos/kart-racing">Demo <span aria-hidden="true">↗</span></a></div></div>
+        </article></div></div></section>
+    <section class="section experience-section" id="experience"><div class="container"><div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>Software built<br>with real teams.</h2><p class="section-intro">ML environments and gameplay systems. Two games released on Steam as part of development teams.</p></div><div class="experience-list"><article class="experience-item"><div class="experience-meta"><span class="timeline-dot" aria-hidden="true"></span><h3>True Bots</h3><p>March 2024 – September 2025</p></div>
+        <div><p class="role">ML Engineer</p><p>Developed racing and shooter ML training environments with PPO and Unity ML-Agents, adaptive training systems and TensorBoard performance monitoring.</p><a class="text-link" href="https://true-bots.com/demos/kart-racing">Technical demo <span aria-hidden="true">↗</span></a></div></article><article class="experience-item"><div class="experience-meta"><span class="timeline-dot" aria-hidden="true"></span><h3>Hagaki Party</h3><p>August 2023 – March 2024</p></div>
+        <div><p class="role">Software Engineer</p><p>Contributed gameplay, multiplayer, inventory, crafting, persistence and AI systems to Ways, released by the team on Steam.</p><a class="text-link" href="https://store.steampowered.com/app/2433680/Ways/">Ways on Steam <span aria-hidden="true">↗</span></a></div></article><article class="experience-item"><div class="experience-meta"><span class="timeline-dot" aria-hidden="true"></span><h3>Garden of Dreams</h3><p>May – August 2023</p></div>
+        <div><p class="role">Software Engineer</p><p>Developed multiplayer gameplay systems and cross-platform UI for Up or Lava, released by the team on Steam.</p><a class="text-link" href="https://store.steampowered.com/app/2549580/Up_or_Lava/">Up or Lava on Steam <span aria-hidden="true">↗</span></a></div></article></div></div></section>
+    <section class="section about-section" id="about"><div class="container"><div class="about-grid"><div><p class="eyebrow">04 / ABOUT</p><h2>Where ML meets<br>software engineering.</h2><p class="section-intro">My projects span NLP, computer vision and reinforcement learning. Experience in Unity helps me think of models as part of working software.</p><p class="spoken-languages">Russian: native. English: Upper Intermediate.</p></div><div class="skills"><h3>Tools and areas</h3><ul><li>Python</li><li>C#</li><li>SQL</li><li>PyTorch</li><li>Transformers</li><li>NLP</li><li>Computer Vision</li><li>Reinforcement Learning</li><li>FastAPI</li><li>Docker</li><li>Unity</li><li>PostgreSQL</li></ul></div></div><div class="personal-grid"><article><span class="personal-number" aria-hidden="true">01</span><h3>Work so far</h3><p>The Audar model trained from scratch, a public ML demo and contributions to the releases of Ways and Up or Lava.</p></article><article><span class="personal-number" aria-hidden="true">02</span><h3>Beyond work and study</h3><p>Personal hobbies and extracurricular activities will be added after clarification.</p></article><article id="plans"><span class="personal-number" aria-hidden="true">03</span><h3>What comes next</h3><p>Further study and career plans are awaiting my clarification.</p></article></div></div></section>
+    <section class="section contact-section" id="contact"><div class="container contact-grid"><div><p class="eyebrow">05 / CONTACT</p><h2>Let’s<br>keep in touch.</h2><p class="section-intro">For questions about projects and professional conversations.</p></div><div class="contact-details"><a class="email-link" href="mailto:rrakhimov06@gmail.com" aria-label="Send an email: rrakhimov06@gmail.com">rrakhimov06@gmail.com<span aria-hidden="true">↗</span></a><div class="social-links"><a class="text-link" href="https://github.com/Ruslon1">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://linkedin.com/in/ruslon">LinkedIn <span aria-hidden="true">↗</span></a></div><div class="privacy"><h3>Privacy</h3><p>This website has no forms, analytics or cookies. Messages are sent through the service you choose. Hosting may keep technical access logs, and external websites have their own privacy policies.</p></div></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2026 Ruslan Rakhimov</p><p>No trackers. Attention to detail.</p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
