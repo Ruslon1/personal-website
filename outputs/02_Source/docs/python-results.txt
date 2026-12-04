@@ -1,0 +1,25 @@
+test_required_counts (test_baseline.BaselineTests.test_required_counts) ... ok
+test_source_has_no_private_cv (test_baseline.BaselineTests.test_source_has_no_private_cv) ... ok
+test_story_criteria_exist (test_baseline.BaselineTests.test_story_criteria_exist) ... ok
+test_unique_traceability_ids (test_baseline.BaselineTests.test_unique_traceability_ids) ... ok
+test_T01_identity_and_unique_heading (test_site.SiteTests.test_T01_identity_and_unique_heading) ... ok
+test_T02_education_and_school (test_site.SiteTests.test_T02_education_and_school) ... ok
+test_T03_learning (test_site.SiteTests.test_T03_learning) ... ok
+test_T04_projects_and_source_links (test_site.SiteTests.test_T04_projects_and_source_links) ... ok
+test_T05_work_and_team_attribution (test_site.SiteTests.test_T05_work_and_team_attribution) ... ok
+test_T07_contact_and_privacy (test_site.SiteTests.test_T07_contact_and_privacy) ... ok
+test_T08_language_and_metadata (test_site.SiteTests.test_T08_language_and_metadata) ... ok
+test_T09_all_language_links_resolve (test_site.SiteTests.test_T09_all_language_links_resolve) ... ok
+test_T10_anchors_and_unique_ids (test_site.SiteTests.test_T10_anchors_and_unique_ids) ... ok
+test_T12_accessible_landmarks (test_site.SiteTests.test_T12_accessible_landmarks) ... ok
+test_T14_no_private_data_or_external_runtime (test_site.SiteTests.test_T14_no_private_data_or_external_runtime) ... ok
+test_T15_asset_budget_and_local_files (test_site.SiteTests.test_T15_asset_budget_and_local_files) ... ok
+test_T16_build_instructions_and_diagrams (test_site.SiteTests.test_T16_build_instructions_and_diagrams) ... ok
+test_release_respects_actual_content_approval (test_site.SiteTests.test_release_respects_actual_content_approval) ... ok
+test_untrusted_text_and_url_handling (test_site.SiteTests.test_untrusted_text_and_url_handling) ... ok
+test_visible_language_labels_match_accessible_names (test_site.SiteTests.test_visible_language_labels_match_accessible_names) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.032s
+
+OK

@@ -4,8 +4,8 @@ The project uses two development iterations. Teacher approval is not claimed.
 
 | Iteration | Planned work | Status |
 | --- | --- | --- |
-| 1 | Requirements, content inventory, design, static multilingual prototype | In progress |
-| 2 | Browser testing, accessibility, review, corrections, submission package | Planned |
+| 1 | Requirements, content inventory, design, static multilingual prototype | Implemented locally; teacher feedback pending |
+| 2 | Browser testing, accessibility, review, corrections, submission package | Local verification complete; owner, human and launch evidence pending |
 
 | Checkpoint | Required evidence | Actual teacher feedback |
 | --- | --- | --- |

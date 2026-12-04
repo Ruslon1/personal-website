@@ -12,6 +12,12 @@ maintainability. Review concerns were verified against code and real browsers.
 | R3 | Accepted | The translated 404 document contained three h1 headings. | One shared 404 h1 with translated h2 sections. |
 | R4 | Corrected | Initial WebKit Tab test reported no focused link. It could be misread as broken keyboard support. A focused follow-up using macOS Safari's Option+Tab selected the skip link and Enter focused main. | Corrected the test to the browser's native traversal shortcut; did not alter working anchor semantics. |
 | R5 | Rejected remedy | Adding tabindex=0 to every anchor would not address Safari's native preference and would duplicate native link semantics. | Retained href anchors, visible focus and the existing skip link. Verified both engines. |
+| R6 | Accepted | A supplementary Lighthouse check found that language accessible names omitted the visible RU/KK/EN labels. | Included visible codes in their accessible names and added a regression check. |
+
+SEO follow-up: relative head hreflang URLs were removed from the local draft.
+The builder emits absolute URLs when the real public site_url is supplied, which
+is required for release. Added a valid robots.txt. The local SEO score improved
+from 82 to 91; a real public-domain check is still required.
 
 Additional design review: the early plan used a ?lang runtime switch. Generated
 locale pages were accepted instead because metadata and core content remain

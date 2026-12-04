@@ -57,12 +57,15 @@ def render(locale, data, common):
     nav = ''.join(f'<a href="#{key}">{escape(label)}</a>' for key, label in data['nav'].items())
     languages = ''.join(
         f'<a href="{locale_path(locale, code)}" lang="{code}" hreflang="{code}" '
-        f'aria-label="{name}" data-language="{code}"'
+        f'aria-label="{code.upper()} — {name}" data-language="{code}"'
         + (' aria-current="page"' if code == locale else '')
         + f'>{code.upper()}</a>'
         for code, name in LANGUAGES.items()
     )
-    alternates = ''.join(f'<link rel="alternate" hreflang="{code}" href="{locale_path(locale, code)}">' for code in LANGUAGES)
+    alternates = ''
+    if common['site_url']:
+        origin = url(common['site_url'].rstrip('/'))
+        alternates = ''.join(f'<link rel="alternate" hreflang="{code}" href="{origin}/{"" if code == "ru" else code + "/"}">' for code in LANGUAGES)
     education = data['education']
     courses = ''.join(
         f'<li><div><h4>{escape(item["name"])}</h4><p>{escape(item["description"])}</p></div>'
@@ -108,7 +111,7 @@ def render(locale, data, common):
   <a class="skip-link" href="#main">{escape(ui['skip'])}</a>
   <header class="site-header">
     <div class="header-inner container">
-      <a class="wordmark" href="#home" aria-label="{escape(common['name'])} — {escape(ui['home'])}"><span class="monogram" aria-hidden="true">rr.</span><span>ruslan rakhimov<span class="wordmark-dot">.</span></span></a>
+      <a class="wordmark" href="#home" aria-label="ruslan rakhimov. — {escape(ui['home'])}"><span class="monogram" aria-hidden="true">rr.</span><span>ruslan rakhimov<span class="wordmark-dot">.</span></span></a>
       <nav class="main-nav" id="main-navigation" aria-label="{escape(ui['menu'])}">{nav}</nav>
       <nav class="language-switch" aria-label="{escape(ui['language'])}">{languages}</nav>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-open-label="{escape(ui['menu'])}" data-close-label="{escape(ui['close'])}" hidden><span class="menu-label">{escape(ui['menu'])}</span><span class="menu-icon" aria-hidden="true"></span></button>
@@ -143,8 +146,8 @@ def build(release=False):
     for code, content in locales.items():
         if shape(content) != expected:
             raise ValueError(f'Incomplete translation structure: {code}')
-    if release and (not common['approved'] or common['open_items']):
-        raise ValueError('Release blocked: owner approval and content questions are outstanding')
+    if release and (not common['approved'] or common['open_items'] or not common['site_url']):
+        raise ValueError('Release blocked: owner approval, content questions or public HTTPS URL are outstanding')
     for code, content in locales.items():
         directory = ROOT / 'site' / ('' if code == 'ru' else code)
         directory.mkdir(parents=True, exist_ok=True)

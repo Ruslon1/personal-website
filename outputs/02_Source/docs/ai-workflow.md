@@ -25,7 +25,7 @@ external-link responses and the review decisions are separate evidence files.
 | Activity | Output used | Verification | Transcript state |
 | --- | --- | --- | --- |
 | Planning | Requirements, two iterations, scope and submission plan | Assignment PDF and baseline tests | Planning text preserved |
-| Implementation | Static builder, original layout, RU/KK/EN pages | 19 Python tests and browser flows | Commands/source in Git; full exchange export needed |
+| Implementation | Static builder, original layout, RU/KK/EN pages | 20 Python tests and browser flows | Commands/source in Git; full exchange export needed |
 | Testing | Browser scenarios and traceability | Actual Chromium and WebKit execution | Full prompt/response exchange needed |
 | Debugging | Contrast issue, WebKit shortcut and route assertion | Focused measurements and reruns | Full prompt/response exchange needed |
 | Refactoring | Shared content, locale rendering and release test | Build and no-script tests | Full prompt/response exchange needed |

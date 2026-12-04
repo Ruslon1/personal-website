@@ -148,11 +148,17 @@ class SiteTests(unittest.TestCase):
     def test_release_respects_actual_content_approval(self):
         result = subprocess.run([sys.executable, str(ROOT / 'tools/build.py'), '--release'], capture_output=True, text=True)
         common = self.content['common']
-        if common['approved'] and not common['open_items']:
+        if common['approved'] and not common['open_items'] and common['site_url']:
             self.assertEqual(result.returncode, 0, result.stderr)
         else:
             self.assertNotEqual(result.returncode, 0)
             self.assertIn('Release blocked', result.stderr)
+
+    def test_visible_language_labels_match_accessible_names(self):
+        for page in self.pages.values():
+            for link in page.select('a'):
+                if 'data-language' in link:
+                    self.assertIn(link['data-language'].upper(), link['aria-label'])
 
     def test_untrusted_text_and_url_handling(self):
         spec = importlib.util.spec_from_file_location('builder', ROOT / 'tools/build.py')

@@ -40,4 +40,4 @@ or inflating qualifications. Owner review remains outstanding.
 Account security: hosting/Git credentials never enter the website or evidence.
 External sites have their own privacy policies. The site has no analytics,
 forms, trackers, cookies or application data storage. Hosting may maintain its
-own access logs, which are outside the static site's control.
+own access logs and technical cookies, which are outside the static site's control.

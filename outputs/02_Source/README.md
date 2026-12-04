@@ -2,7 +2,8 @@
 
 Original three-language portfolio for Software Engineering TSIS 01. Static HTML
 is generated from one content file. The public site has no runtime dependencies,
-database, analytics, cookies or contact form. Python 3.10+ is sufficient to build.
+database, analytics or contact form and sets no cookies. The host may use its own
+technical cookies. Python 3.10+ is sufficient to build.
 
 ## Local development
 
@@ -25,7 +26,8 @@ CSS and progressive enhancements live in `site/assets/`. Generated HTML is
 committed so the website can be uploaded directly to InfinityFree.
 
 Before release, resolve every content question in `docs/content-review.md`, set
-the actual content approval flag, and run `python3 tools/build.py --release`.
+the actual content approval flag and public HTTPS site_url in profile.json,
+and run `python3 tools/build.py --release`.
 Upload **only the contents of site/** into the hosting web root, usually
 `htdocs`. Do not upload CV, documentation, tests or source history.
 Enable HTTPS, test the hosted website and complete `../04_Demo.txt`.
@@ -36,6 +38,13 @@ See `docs/requirements.json`, `docs/testing.md`, `docs/checkpoints.md`,
 `docs/ai-workflow.md` and `docs/review.md`. Draft submission documents explicitly
 distinguish verified work from outstanding owner, teacher and hosting steps.
 The local repository has no remote until the owner chooses one.
+
+Optional browser tests use Playwright, installed separately for development.
+Run `node tools/browser-check.mjs http://127.0.0.1:8765 browser-results` after
+installing its Chromium and WebKit engines. These packages are never uploaded.
+PDF generation uses ReportLab and the documented macOS Arial font paths.
+Presentation generation uses the Codex-provided Artifact Tool runtime and
+finalizer environment variables specified at the end of its builder script.
 
 ## License and attribution
 

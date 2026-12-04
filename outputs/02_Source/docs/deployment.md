@@ -3,7 +3,8 @@
 1. Sign into or create a free InfinityFree account personally. Keep credentials
    outside the project. Create a free hosting account and subdomain. Buy nothing.
 2. Confirm content and Kazakh translations. Resolve open_items in profile.json
-   only after actual answers, set approved=true, build with --release and test.
+   only after actual answers, set approved=true and the real public HTTPS site_url,
+   build with --release and test. The URL enables absolute language metadata.
 3. Upload only the contents of site/ to the subdomain's web root (usually htdocs),
    including assets/, en/, kk/, .htaccess and 404.html. Keep relative paths intact.
 4. Enable the free SSL certificate using the host's current instructions. Wait

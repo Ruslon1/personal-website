@@ -69,7 +69,8 @@
       "Hobbies and extracurricular activities",
       "Future study or career plans",
       "Third-year / CV date discrepancy"
-    ]
+    ],
+    "site_url": ""
   },
   "locales": {
     "ru": {
@@ -231,7 +232,7 @@
         "text": "Для вопросов о проектах и профессионального общения.",
         "email": "Написать на email",
         "privacy_title": "О приватности",
-        "privacy": "На этом сайте нет форм, аналитики и cookies. Сообщения отправляются через выбранный вами сервис. Хостинг может вести технические журналы, а внешние сайты используют собственные политики приватности."
+        "privacy": "Код этого сайта не собирает сообщения, не использует аналитику и не устанавливает cookies. Для связи открывается выбранный вами сервис. Хостинг и внешние сайты могут вести технические журналы и использовать собственные cookies и политики приватности."
       },
       "footer": {
         "name": "Ruslan Rakhimov",
@@ -398,7 +399,7 @@
         "text": "For questions about projects and professional conversations.",
         "email": "Send an email",
         "privacy_title": "Privacy",
-        "privacy": "This website has no forms, analytics or cookies. Messages are sent through the service you choose. Hosting may keep technical access logs, and external websites have their own privacy policies."
+        "privacy": "The website code does not collect messages, use analytics or set cookies. Contact links open the service you choose. Hosting and external websites may keep technical logs and use their own cookies and privacy policies."
       },
       "footer": {
         "name": "Ruslan Rakhimov",
@@ -565,7 +566,7 @@
         "text": "Жобалар туралы сұрақтар мен кәсіби қарым-қатынас үшін.",
         "email": "Email жіберу",
         "privacy_title": "Құпиялық",
-        "privacy": "Бұл сайтта формалар, аналитика және cookies жоқ. Хабарлар сіз таңдаған сервис арқылы жіберіледі. Хостинг техникалық журналдарды сақтауы мүмкін, ал сыртқы сайттардың өз құпиялық саясаттары бар."
+        "privacy": "Сайт коды хабарларды жинамайды, аналитиканы қолданбайды және cookies орнатпайды. Байланыс сілтемелері сіз таңдаған сервисті ашады. Хостинг пен сыртқы сайттар техникалық журналдарды сақтап, өз cookies файлдары мен құпиялық саясаттарын қолдануы мүмкін."
       },
       "footer": {
         "name": "Ruslan Rakhimov",

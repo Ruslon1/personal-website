@@ -3,7 +3,7 @@
 Session date: 2026-12-04. Environment: local Python HTTP server at
 http://127.0.0.1:8765/. This is not InfinityFree HTTPS evidence.
 
-19 Python checks pass. They cover baseline consistency, factual content presence,
+20 Python checks pass. They cover baseline consistency, factual content presence,
 three locales, links, anchors, landmarks, private-data exclusion, local assets,
 size budget, instructions, URL escaping and release readiness.
 
@@ -53,3 +53,11 @@ and an anonymous label, device/browser, success or failure, observations, defect
 fixes and the related commit. No participant or teacher feedback is invented.
 
 Forms/authentication tests: not applicable because neither feature exists.
+
+## Supplementary diagnostics
+
+axe scanned all three locales against selected WCAG A/AA rule sets and found
+zero violations. Lighthouse local simulated mobile scores were performance 100,
+accessibility 100, best practices 100 and SEO 91. Public hosting may differ.
+A label/name mismatch was corrected and the public-origin hreflang metadata is
+intentionally deferred until the actual HTTPS URL is configured.
