@@ -129,7 +129,7 @@ await finalizePresentation({
   explicitTotalSlideCount: 8, requiredNativeTableOwnerSlides: [], requiredNativeChartOwnerSlides: [],
   fontPolicy: { basis: 'design', families: [font] },
   verifyArtifactToolImport: true,
-  receiptPath: path.join(staging, 'validation.json'),
+  receiptPath: path.join(staging, path.basename(validated) + '.validation.json'),
 });
 await fs.copyFile(validated, path.join(output, '05_presentation.pptx'));
 console.log('Created and validated 05_presentation.pptx with 8 editable slides.');
