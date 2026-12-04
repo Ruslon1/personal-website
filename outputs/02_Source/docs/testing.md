@@ -27,7 +27,7 @@ are supplementary diagnostics and do not replace manual testing.
 | Test | Criterion | Current result |
 | --- | --- | --- |
 | T01 | AC-01 Introduction | PASS local |
-| T02 | AC-02 Education | PASS supplied data; course confirmation pending |
+| T02 | AC-02 Education | PASS against supplied owner statement and CV |
 | T03 | AC-03 Selected courses | PASS against supplied CV |
 | T04 | AC-04 Projects | PASS content/links; metrics remain CV claims |
 | T05 | AC-05 Experience | PASS content and team attribution |

@@ -23,10 +23,12 @@ been independently certified.
 
 ## Open questions
 
-1. Confirm third year: the chat says third year; CV dates are 2024 to 2028.
-   Show third year from the explicit message and omit dates until resolved.
-2. Confirm personal hobbies, extracurricular activity and future study/career plans.
-3. Review Kazakh wording and final public contact details before publication.
+1. Confirm personal hobbies, extracurricular activity and future study/career plans.
+2. Review Kazakh wording and final public contact details before publication.
+
+Date clarification: a 2024 start is consistent with third year in December 2026.
+An earlier chat question incorrectly treated these as conflicting; no course
+clarification is required. The site uses the explicit third-year statement.
 
 ## Risks and controls
 
