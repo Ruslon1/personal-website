@@ -1,7 +1,15 @@
 flowchart LR
-    Visitor((Visitor)) --> Profile[Read profile and education]
-    Visitor --> Projects[Inspect projects and experience]
-    Visitor --> Locale[Switch RU / KK / EN]
-    Visitor --> Contact[Open professional contact]
-    Locale --> Section[Keep the current section]
-    Projects --> External[Open public evidence at its source]
+    Visitor((Visitor))
+    subgraph Website[Personal website]
+        Profile([Read profile and education])
+        Projects([Inspect projects and experience])
+        Locale([Switch RU / KK / EN])
+        Contact([Open professional contact])
+        Section([Keep the current section])
+    end
+    Visitor --> Profile
+    Visitor --> Projects
+    Visitor --> Locale
+    Visitor --> Contact
+    Locale -. include .-> Section
+    Projects --> External[Public project evidence]

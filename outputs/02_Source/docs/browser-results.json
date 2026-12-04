@@ -1,0 +1,80 @@
+{
+  "base": "http://127.0.0.1:8765",
+  "results": [
+    {
+      "name": "chromium: all locales, metadata, assets and 4 viewports",
+      "status": "PASS",
+      "details": "12 layout and locale combinations"
+    },
+    {
+      "name": "chromium: locale switches preserve every section",
+      "status": "PASS",
+      "details": "18 transitions per engine"
+    },
+    {
+      "name": "chromium: keyboard skip link",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "chromium: mobile menu, section focus and Escape",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "chromium: assets via HTTP",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "chromium: visible text contrast",
+      "status": "PASS",
+      "details": "Computed static text colors; decorative and hidden text excluded. Manual review also required."
+    },
+    {
+      "name": "chromium: core content and language navigation without JavaScript",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "webkit: all locales, metadata, assets and 4 viewports",
+      "status": "PASS",
+      "details": "12 layout and locale combinations"
+    },
+    {
+      "name": "webkit: locale switches preserve every section",
+      "status": "PASS",
+      "details": "18 transitions per engine"
+    },
+    {
+      "name": "webkit: keyboard skip link",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "webkit: mobile menu, section focus and Escape",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "webkit: assets via HTTP",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "webkit: visible text contrast",
+      "status": "PASS",
+      "details": "Computed static text colors; decorative and hidden text excluded. Manual review also required."
+    },
+    {
+      "name": "webkit: core content and language navigation without JavaScript",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Browser runtime errors",
+      "status": "PASS",
+      "details": []
+    }
+  ]
+}

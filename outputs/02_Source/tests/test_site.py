@@ -145,10 +145,14 @@ class SiteTests(unittest.TestCase):
         for name in ('README.md', 'AGENTS.md', 'docs/diagrams/components.mmd', 'docs/diagrams/use-cases.mmd'):
             self.assertTrue((ROOT / name).is_file())
 
-    def test_release_blocks_unapproved_content(self):
+    def test_release_respects_actual_content_approval(self):
         result = subprocess.run([sys.executable, str(ROOT / 'tools/build.py'), '--release'], capture_output=True, text=True)
-        self.assertNotEqual(result.returncode, 0)
-        self.assertIn('Release blocked', result.stderr)
+        common = self.content['common']
+        if common['approved'] and not common['open_items']:
+            self.assertEqual(result.returncode, 0, result.stderr)
+        else:
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('Release blocked', result.stderr)
 
     def test_untrusted_text_and_url_handling(self):
         spec = importlib.util.spec_from_file_location('builder', ROOT / 'tools/build.py')

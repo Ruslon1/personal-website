@@ -150,7 +150,7 @@ def build(release=False):
         directory.mkdir(parents=True, exist_ok=True)
         (directory / 'index.html').write_text(render(code, content, common), encoding='utf-8')
     error_text = ''.join(
-        f'<section lang="{code}"><h1>{escape(content["ui"]["not_found"])}</h1><p>{escape(content["ui"]["not_found_text"])}</p><a href="/{"" if code == "ru" else code + "/"}">{LANGUAGES[code]}</a></section>'
+        f'<section lang="{code}"><h2>{escape(content["ui"]["not_found"])}</h2><p>{escape(content["ui"]["not_found_text"])}</p><a href="/{"" if code == "ru" else code + "/"}">{LANGUAGES[code]}</a></section>'
         for code, content in locales.items()
     )
     (ROOT / 'site/404.html').write_text(
@@ -158,7 +158,7 @@ def build(release=False):
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
         '<meta name="robots" content="noindex"><title>404 — Ruslan Rakhimov</title>'
         '<link rel="stylesheet" href="/assets/style.css"></head><body>'
-        f'<main class="error-page container"><p class="eyebrow">404</p>{error_text}</main></body></html>',
+        f'<main class="error-page container"><h1>404</h1>{error_text}</main></body></html>',
         encoding='utf-8',
     )
     print('Built RU, KK, EN and 404. ' + ('Release approved.' if release else 'Draft: content review remains required.'))
