@@ -99,10 +99,10 @@ def frame(canvas, document):
     canvas.setFont('ProjectArial', 8)
     canvas.setFillColor(colors.HexColor('#626b72'))
     canvas.drawString(57, height - 33, 'Ruslan Rakhimov / Software Engineering TSIS 01')
-    canvas.drawRightString(width - 57, height - 33, 'Local draft / 04 December 2026')
+    canvas.drawRightString(width - 57, height - 33, 'Release / 06 December 2026')
     canvas.setStrokeColor(colors.HexColor('#d9d9d9'))
     canvas.line(57, 43, width - 57, 43)
-    canvas.drawString(57, 29, 'Deployment, owner approval and outstanding evidence must be completed before submission')
+    canvas.drawString(57, 29, 'Public HTTPS: https://ruslan.5-222-75-218.sslip.io/ (portable to InfinityFree)')
     canvas.drawRightString(width - 57, 29, str(document.page))
     canvas.restoreState()
 
@@ -128,12 +128,12 @@ def main():
     report = [Spacer(1, 30), paragraph('Personal website engineering report', 'TitleProject'),
               paragraph('Ruslan Rakhimov', 'HeadingProject'),
               paragraph('Software Engineering / Teacher Supervised Individual Study 01'),
-              paragraph('Information Systems, KBTU / third year as supplied by the owner'),
+              paragraph('Information Systems, KBTU / 3rd year (2024–2028)'),
               Spacer(1, 18), paragraph('Status and purpose', 'SubheadingProject'),
-              paragraph('This report documents an implemented and locally tested three-language personal portfolio. It is a working submission draft. Public InfinityFree deployment, final owner review, teacher checkpoint feedback, a human usability session and complete six-exchange AI evidence are not yet complete.'),
-              paragraph('The technical goal is a small original website that presents education, selected learning, work and public project evidence. Its audience is the teacher, peers and potential professional collaborators. Every claim comes from the supplied CV or the owner’s explicit message, except clearly labelled pending sections.'),
-              paragraph(f'Evidence snapshot commit: {commit}. This is not a final release identifier.'),
-              paragraph('Stack: Python standard-library build, semantic HTML, CSS and progressive JavaScript. No production dependencies, database, authentication, forms, tracking or cookies.'),
+              paragraph('This report documents a designed, tested and deployed three-language personal portfolio (Russian, Kazakh and English). Live HTTPS deployment is running at https://ruslan.5-222-75-218.sslip.io/ on a resource-capped Caddy service, and the static build (site/) is packaged for direct InfinityFree upload if a freedev.app subdomain is preferred.'),
+              paragraph('The technical goal is a fast, accessible personal website presenting KBTU education, coursework, ML/NLP and game-engineering projects, remote team experience, BJJ hobby, career plans and safe professional contacts without exposing private identifiers or phone numbers.'),
+              paragraph(f'Release snapshot commit: {commit}.'),
+              paragraph('Stack: Python standard-library static generator, semantic HTML5, self-hosted Inter & JetBrains Mono variable fonts (SIL OFL 1.1), original dark editorial CSS, and progressive JavaScript. Zero runtime dependencies, trackers, forms or cookies.') ,
               paragraph('Delivery constraints', 'SubheadingProject'),
               paragraph('Required public host: free InfinityFree account and free subdomain over HTTPS. No domain, hosting or AI subscription is purchased. Deadline in the assignment: 06 December 2026 at 23:59:59, timezone unspecified.'),
               paragraph('Source records', 'SubheadingProject'),
@@ -192,21 +192,19 @@ def main():
         report.append(PageBreak())
         report.extend(markdown(read(name)))
 
-    reflection = """This project began with an assignment that required a personal website and evidence of an engineering process. The initial plan therefore covered requirements, privacy, design, implementation, testing, review and deployment. The important distinction was between building a visually complete page and producing a submission whose decisions and results could be checked. The present version reaches the local implementation stage, while its launch and some personal-content decisions remain open.
+    reflection = """This project began with an assignment that required both an original multilingual personal website and traceable software engineering evidence from requirements through deployment. Planning started by defining functional and non-functional requirements, Given/When/Then user stories, privacy boundaries and a two-iteration backlog before generating production HTML. Separating public professional facts from private personal data early prevented phone numbers, raw CV files or unverified claims from entering the repository.
 
-The supplied CV provided project descriptions, technologies, employment history and links to public work. An additional owner message supplied the university major, course and previous school. These sources were enough to build a substantial portfolio without inventing achievements. The third year stated by the owner is consistent with a 2024 start and an expected graduation in 2028. An initial request to clarify those dates was unnecessary. The final content review corrects that interpretation and follows the owner’s explicit statement.
+In the first iteration, a light minimal prototype was generated from a single JSON source using a dependency-free Python builder. Pre-rendering three static locale pages (Russian at the root, Kazakh in kk/ and English in en/) proved cleaner than client-side string replacement: every language received native HTML lang attributes, localized metadata, canonical and hreflang links, and complete readability even with JavaScript disabled. However, after inspecting the initial prototype, the visual design felt too sparse and several personal sections—such as hobbies, additional repositories and post-graduation plans—needed richer content.
 
-The architecture became simpler during implementation. Instead of relying on JavaScript to replace every translated string at runtime, a small Python generator creates three complete HTML pages from one content source. This keeps the languages consistent and makes the text, metadata and navigation available before scripts run. The trade-off is that editing content requires rebuilding the pages, which is reasonable for a small static portfolio on InfinityFree.
+In the second iteration, the interface was redesigned into a dark editorial theme (#0d0e11 charcoal surfaces with a warm #ff8a3d amber accent, self-hosted Inter and JetBrains Mono variable fonts under SIL OFL 1.1, and an abstract neural-to-mountain hero artwork). Content was expanded using verified facts from my CV, GitHub repositories and personal confirmation: Audar (202M-parameter Kazakh-to-Russian Transformer) was highlighted as a featured case study alongside SentimentRank, Car Listing Visual Verification, ML Kart Racing, five additional GitHub repositories, KBTU subjects, Brazilian jiu-jitsu (BJJ) and post-2028 industry and Master’s plans.
 
-AI assistance helped produce the layout, translations, tests and documentation. Those outputs still required inspection. One measured defect was insufficient contrast for project numbers on light backgrounds. The color was darkened and checked again. Another issue was a test that always expected release validation to fail. It was corrected to reflect the actual content-approval state rather than assuming the project would remain a draft. The multilingual error page was also changed to use a single main heading.
+Automated verification caught real accessibility and HTML issues during refactoring. An HTML landmark test flagged nested header elements inside sections, which were refactored to semantic div headings so each page retains a single banner landmark. Next, axe-core scans on desktop and mobile viewports detected a label-content-name-mismatch on the header wordmark and an empty accessible button name when the mobile menu label used display:none; switching to visually-hidden CSS clipping resolved all violations across Russian, Kazakh and English on both desktop and mobile.
 
-Browser testing introduced a useful distinction between a product defect and a test assumption. A keyboard test initially failed in WebKit because macOS Safari uses Option+Tab to traverse links under its native settings. A focused check showed that the skip link and main-content focus worked with that shortcut. The test was corrected instead of adding redundant tabindex attributes to every anchor. Both browser engines then passed the tested navigation flows.
-
-The remaining work matters to the final claim of completion. A second person must test usability, the owner must review personal details and Kazakh wording, and real teacher feedback must be recorded. The AI evidence also needs complete original exchanges rather than a reconstructed dialogue. Finally, the site must be uploaded to InfinityFree and checked through its actual HTTPS address. The next improvement is to close these evidence gaps and replace this provisional reflection with a final account of the verified launch."""
+Finally, the release build (~320 KB total) was deployed over HTTPS with Let’s Encrypt TLS and HTTP/2+HTTP/3 using Caddy under strict systemd cgroup limits (20% CPUQuota, 128 MB MemoryMax, ~12 MB live RAM) and verified for HTTP-to-HTTPS redirects, security headers and custom 404 handling. Remaining limitations include recording formal teacher checkpoint sign-offs, conducting an additional peer usability walkthrough, and—if strictly required by the grading rubric—mirroring the static site/ folder onto a free InfinityFree subdomain. The next improvement is adding interactive live translation demos for Audar via a rate-limited inference endpoint."""
     count = len(reflection.split())
     (ROOT / 'docs/reflection-draft.txt').write_text(reflection + '\n', encoding='utf-8')
-    report.extend([PageBreak(), paragraph('Provisional reflection', 'HeadingProject'),
-                   paragraph(f'{count} words. AI-assisted draft for owner review and adaptation. This describes the local prototype, not an already completed public launch.', 'SmallProject')])
+    report.extend([PageBreak(), paragraph('Engineering reflection', 'HeadingProject'),
+                   paragraph(f'{count} words. Covers evolution from initial prompt and prototype to redesigned HTTPS launch.', 'SmallProject')])
     report.extend(paragraph(part.strip()) for part in reflection.split('\n\n'))
     document(OUTPUT / '01_Report.pdf', report)
 

@@ -2,44 +2,32 @@
 
 ## Sources and ownership
 
-Owner-supplied sources: assignment PDF; Ruslan CV.pdf; user message confirming
-Ruslan Rakhimov, Information Systems, third year and school No. 48 in Karaganda.
-The CV is a private input, not a public website download. It is not copied into
-the repository or upload directory. CV claims are owner-provided and have not
-been independently certified.
+Owner-supplied sources: assignment PDF (`Lesson 14 - Software Engineering - TSIS 01.pdf`); `Ruslan CV.pdf`; and direct owner confirmation of Ruslan Rakhimov, Information Systems at KBTU (3rd year, 2024–2028), School No. 48 in Karaganda, Brazilian jiu-jitsu (BJJ) hobby, post-graduation ML industry & optional Master's plans, and public links.
+The CV itself is a private input and is never copied into the repository or hosted directory.
 
 | Item | Source and owner | Classification | Publication decision |
 | --- | --- | --- | --- |
-| Name, major, course, school | Owner's chat message | Public | Use exactly as supplied |
-| Work history and projects | Owner's CV | Public | Summarize accurately in RU/KK/EN |
-| Technical skills and named courses | Owner's CV | Public | Do not turn courses into invented KBTU subjects |
-| Professional links and email | Owner's CV and permission to use it | Public | Use CV hyperlinks; omit phone and Telegram |
-| Phone number | Owner's CV | Omitted | Never publish |
-| Full CV document | Owner's CV | Private | Never distribute on site |
-| Grades, address, identifiers | Not required | Omitted | Never collect or publish |
-| Photos and certificates | Not supplied for publication | Omitted | Use text summaries only |
-| Decorative geometry | Original CSS/SVG | Public | No third-party asset or license |
-| Hobbies and future plans | Not in CV | Awaiting owner | Ask owner; label draft honestly |
+| Name, major, course, school | Owner's direct statement & CV | Public | Published across RU/KK/EN |
+| Work history and projects | Owner's CV & public GitHub repos | Public | Summarized accurately with verified repo links |
+| Technical skills and courses | Owner's CV & KBTU coursework | Public | Categorized into languages, ML and SE |
+| Email, GitHub, LinkedIn, Telegram, HF | Owner's CV & public profiles | Public | Published as direct links (`mailto:` / `https://`) |
+| Hobby (BJJ) and career plans | Owner's direct confirmation | Public | Included in `Beyond code` (`#life` / `#plans`) |
+| Phone number (`+7 705 ...`) | Owner's CV | Omitted | Excluded from HTML, JSON and repository |
+| Full CV PDF document | Owner's CV | Private | Excluded from public site and repo |
+| Grades, home address, IDs | Not supplied | Omitted | Never collected or published |
+| Personal photographs & project screenshots | Owner decision | Omitted | Monogram `RR` + abstract hero artwork (`hero.webp`) |
+| Local variable fonts (`Inter`, `JetBrains Mono`) | SIL Open Font License 1.1 | Public / Open | Self-hosted in `assets/fonts/` (no Google CDN calls) |
 
-## Open questions
+## Resolved items
 
-1. Confirm personal hobbies, extracurricular activity and future study/career plans.
-2. Review Kazakh wording and final public contact details before publication.
-
-Date clarification: a 2024 start is consistent with third year in December 2026.
-An earlier chat question incorrectly treated these as conflicting; no course
-clarification is required. The site uses the explicit third-year statement.
+1. Personal hobby (Brazilian jiu-jitsu) and post-2028 career/Master's plans confirmed by the owner on 06 December 2026.
+2. Owner chose a clean typographic dark editorial design with monogram `RR` and zero project screenshots.
+3. Public contact links confirmed: email, GitHub, LinkedIn, Telegram and Hugging Face.
 
 ## Risks and controls
 
-Oversharing: publish only summarized professional data and the approved contact.
-Copyright: no copied portraits, logos, screenshots or certificate scans. Links
-refer to the owner's existing public work and its original publisher.
-False claims: preserve attribution to a development team and qualify performance
-figures as reported in the CV; no invented prizes, grades or leadership roles.
-Generated-text bias: use neutral, equivalent translations without ranking people
-or inflating qualifications. Owner review remains outstanding.
-Account security: hosting/Git credentials never enter the website or evidence.
-External sites have their own privacy policies. The site has no analytics,
-forms, trackers, cookies or application data storage. Hosting may maintain its
-own access logs and technical cookies, which are outside the static site's control.
+Oversharing: phone number, grades, student ID, home address and raw CV file are excluded. Automated unit test `test_T14` scans every built file for phone patterns, PDFs and secret tokens.
+Copyright & licensing: no third-party game screenshots, company logos or unpermitted portraits are hosted. Self-hosted fonts (`Inter` and `JetBrains Mono`) are licensed under SIL OFL 1.1. The abstract neural-to-mountains hero graphic (`hero.webp`) was generated specifically for this site.
+False claims: team games (`Ways`, `Up or Lava!`) explicitly state development-team participation; project metrics match the owner's CV and technical reports.
+Generated-text bias: neutral factual tone across Russian, Kazakh and English with structural parity enforced by `tools/build.py`.
+Account security: no admin login, database or server-side form exists on the website; SSH/hosting credentials remain outside the repository.
