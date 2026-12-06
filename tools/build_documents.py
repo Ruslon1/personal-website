@@ -16,7 +16,8 @@ from reportlab.platypus import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT.parent
+OUTPUT = ROOT / 'submission'
+OUTPUT.mkdir(exist_ok=True)
 FONT_DIRECTORY = Path('/System/Library/Fonts/Supplemental')
 pdfmetrics.registerFont(TTFont('ProjectArial', str(FONT_DIRECTORY / 'Arial.ttf')))
 pdfmetrics.registerFont(TTFont('ProjectArialBold', str(FONT_DIRECTORY / 'Arial Bold.ttf')))
@@ -169,7 +170,7 @@ def main():
     report.extend([
         PageBreak(),
         paragraph('UML Diagrams & Wireframes', 'HeadingProject'),
-        paragraph('Editable sources in `02_Source/docs/diagrams/` (`use-cases.mmd`, `components.mmd`, `wireframe-*.svg`).', 'SmallProject'),
+        paragraph('Editable sources in `docs/diagrams/` (`use-cases.mmd`, `components.mmd`, `wireframe-*.svg`).', 'SmallProject'),
         paragraph('Use-Case Diagram', 'SubheadingProject'),
         Image(str(ROOT / 'docs/diagrams/use-cases.png'), width=460, height=238),
         paragraph('Component Diagram', 'SubheadingProject'),
@@ -180,8 +181,8 @@ def main():
     wf = Table([[Image(str(ROOT / 'docs/diagrams/wireframe-desktop.png'), width=320, height=240),
                  Image(str(ROOT / 'docs/diagrams/wireframe-mobile.png'), width=120, height=375)]], colWidths=[340, 140])
     wf.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 0)]))
-    live = Table([[Image(str(OUTPUT / 'preview-desktop.png'), width=320, height=223),
-                   Image(str(OUTPUT / 'preview-mobile.png'), width=98, height=377)]], colWidths=[340, 140])
+    live = Table([[Image(str(ROOT / 'docs/screenshots/preview-desktop.png'), width=320, height=223),
+                   Image(str(ROOT / 'docs/screenshots/preview-mobile.png'), width=98, height=377)]], colWidths=[340, 140])
     live.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 0)]))
     report.extend([
         paragraph('Desktop & Mobile Wireframes', 'SubheadingProject'), wf,

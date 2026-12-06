@@ -1,6 +1,6 @@
-work/
 **/__pycache__/
 **/.DS_Store
 **/node_modules/
-/outputs/*.zip
-/outputs/*.bundle
+/submission/
+/*.zip
+/*.bundle
