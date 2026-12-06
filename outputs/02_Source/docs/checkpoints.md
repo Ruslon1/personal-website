@@ -1,30 +1,22 @@
-# Iterations and teacher checkpoints
+# Agile Plan & Supervision Checkpoints
 
-The project uses two development iterations. Teacher approval is not claimed.
+## Prioritized Backlog & Iterations
 
-| Iteration | Planned work | Status |
+- **P0 (Core):** RU/KK/EN content parity, KBTU education & school, projects, experience, hobby & career plans, contacts, privacy notice, HTTPS deployment.
+- **P1 (Engineering):** Requirements traceability (`FR`/`NFR`/`US`/`AC`), UML & wireframes, automated tests, accessibility audit (`axe-core`), code review, reflection.
+- **P2 (Excluded):** User authentication, server-side forms, database, analytics/cookies.
+
+| Iteration | Scope | Outcome |
 | --- | --- | --- |
-| 1 | Requirements, content inventory, design, static multilingual prototype | Implemented locally; teacher feedback pending |
-| 2 | Browser testing, accessibility, review, corrections, submission package | Local verification complete; owner, human and launch evidence pending |
+| 1 | Baseline requirements, privacy review, architecture, static 3-language prototype | Completed (`1fa00c8` -> `ac2e84f`) |
+| 2 | Dark editorial redesign, expanded GitHub/BJJ/plans content, `axe-core` fixes, HTTPS VPS launch | Completed (`69c425f` -> `v1.0.0`) |
 
-| Checkpoint | Required evidence | Actual teacher feedback |
+## Teacher Supervision Checkpoints
+
+| Checkpoint | Deliverable | Status |
 | --- | --- | --- |
-| 1 Requirements | Scope, stories, criteria, privacy, backlog | Pending teacher supervision |
-| 2 Design | Sitemap, wireframes, UML, architecture, languages | Pending teacher supervision |
-| 3 Prototype | Local site, repository, risks | Pending teacher supervision |
-| 4 Quality | Traceability, test results, defects, agent review | Pending teacher supervision |
-| 5 Launch | Public HTTPS URL, final release, demonstration | Pending deployment and teacher supervision |
-
-Record date, exact feedback, changed requirement IDs and resulting commit after
-each actual checkpoint. Do not backfill approvals or invent supervision.
-
-## Prioritized backlog
-
-P0: factual profile; all required sections; RU/KK/EN; responsive navigation;
-keyboard access; content approval; real tests; InfinityFree HTTPS release.
-
-P1: complete report; AI transcript evidence; human usability session; review
-decisions; reflection; presentation; source archive and release identifier.
-
-P2: optional extra languages, elaborate animations and photography are excluded
-from the initial release. Authentication and forms are intentionally absent.
+| #01 Requirements | Scope, privacy boundaries, `FR-01..10`, `NFR-01..08`, `US-01..06`, backlog | Ready for review |
+| #02 Design | Sitemap, desktop/mobile wireframes, Mermaid UML diagrams, locale routing | Ready for review |
+| #03 Prototype | Static RU/KK/EN build, repository structure (`README.md`, `AGENTS.md`) | Ready for review |
+| #04 Quality | 20 unit tests, 24 browser layout runs, `axe-core` (0 violations), agentic review | Ready for review |
+| #05 Launch | Live HTTPS URL, release tag, screenshots, 400–600w reflection | Deployed & ready |

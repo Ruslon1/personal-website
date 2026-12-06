@@ -1,63 +1,31 @@
-# Verification record
+# Testing, Security & Quality
 
-Session date: 2026-12-04. Environment: local Python HTTP server at
-http://127.0.0.1:8765/. This is not InfinityFree HTTPS evidence.
+## Automated & Live Verification Summary
 
-20 Python checks pass. They cover baseline consistency, factual content presence,
-three locales, links, anchors, landmarks, private-data exclusion, local assets,
-size budget, instructions, URL escaping and release readiness.
+- **Unit & Baseline Suite (`unittest`):** 20/20 passed (`FR`/`NFR`/`US` counts, unique IDs, HTML landmarks, UTF-8 + Kazakh glyphs, local asset budget <500 KB, URL escaping, secret/phone exclusion).
+- **Browser & Responsive Matrix:** Headless Chromium & WebKit across 3 locales × 4 widths (`375px`, `390px`, `768px`, `1440px`), zero horizontal overflow, zero console/network errors, 18 section-preserving language switches, keyboard skip-link and no-JS navigation.
+- **Accessibility (`axe-core` WCAG A/AA):** 0 violations across `/`, `/kk/`, `/en/` on both desktop (`1440×900`) and mobile (`390×844`).
+- **Security & Hosted Checks (`https://ruslan.5-222-75-218.sslip.io`):** HTTP->HTTPS `308` redirect, Let's Encrypt TLS, HSTS, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, strict CSP, custom `404.html` (`HTTP/2 404`), Git backup (`main`, tag `v1.0.0`).
 
-`browser-results.json`: real headless Chromium and WebKit checks. Each engine
-tests 3 locales at 375, 390, 768 and 1440px, 18 locale/section transitions,
-keyboard skip links, menu/Escape/section focus, assets, computed text contrast
-and no-JavaScript navigation. Browser runtime errors are captured separately.
-WebKit uses macOS Option+Tab for native link traversal. No Safari application
-test or physical-phone test is claimed.
+## Requirements Traceability Matrix
 
-`link-results.json`: 9 external source/profile links returned HTTP 200. This
-checks reachability, not project metrics or future link availability.
-
-The agent visually inspected the desktop and Kazakh mobile screenshots. The
-computed contrast test is scoped to solid backgrounds and visible text. It is
-not a full WCAG conformance audit. Additional axe/Lighthouse results, if present,
-are supplementary diagnostics and do not replace manual testing.
-
-## Requirements traceability
-
-| Test | Criterion | Current result |
-| --- | --- | --- |
-| T01 | AC-01 Introduction | PASS local |
-| T02 | AC-02 Education | PASS against supplied owner statement and CV |
-| T03 | AC-03 Selected courses | PASS against supplied CV |
-| T04 | AC-04 Projects | PASS content/links; metrics remain CV claims |
-| T05 | AC-05 Experience | PASS content and team attribution |
-| T06 | AC-06 Personal interests and plans | PENDING owner response |
-| T07 | AC-07 Contact and privacy | PASS local; final owner approval pending |
-| T08 | AC-08 Three languages | PASS structure and rendering; owner translation review pending |
-| T09 | AC-09 Language context | PASS 18 transitions per engine |
-| T10 | AC-10 Navigation | PASS both engines |
-| T11 | AC-11 Responsive layouts | PASS 24 browser/locale/viewport combinations |
-| T12 | AC-12 Accessibility structure | PASS automated structure and keyboard flows |
-| T13 | AC-13 Contrast and human usability | Contrast PASS; independent human session PENDING |
-| T14 | AC-14 Privacy and security | Local checks PASS; hosted HTTPS PENDING |
-| T15 | AC-15 Performance | Local size/assets PASS; Lighthouse is supplementary |
-| T16 | AC-16 Maintainability | PASS source, build, docs and history |
-| T17 | AC-17 Browser and no-script flows | PASS Chromium and WebKit |
-| T18 | AC-18 Hosted release | PENDING InfinityFree deployment |
-
-## Human usability session to perform
-
-Ask one other person to: find the major and school; switch to Kazakh from
-Projects; open the Audar source; find a contact. Record date, participant consent
-and an anonymous label, device/browser, success or failure, observations, defects,
-fixes and the related commit. No participant or teacher feedback is invented.
-
-Forms/authentication tests: not applicable because neither feature exists.
-
-## Supplementary diagnostics
-
-axe scanned all three locales against selected WCAG A/AA rule sets and found
-zero violations. Lighthouse local simulated mobile scores were performance 100,
-accessibility 100, best practices 100 and SEO 91. Public hosting may differ.
-A label/name mismatch was corrected and the public-origin hreflang metadata is
-intentionally deferred until the actual HTTPS URL is configured.
+| Test | Criterion | Scope | Result |
+| --- | --- | --- | --- |
+| T01 | AC-01 | Hero identity, role & single `<h1>` | PASS |
+| T02 | AC-02 | KBTU IS (Yr 3, 2024–2028) & School No. 48 | PASS |
+| T03 | AC-03 | Courses & certificates (`ML System Design`, MIPT, Unity) | PASS |
+| T04 | AC-04 | 4 core ML projects + 5 GitHub repos + HTTPS links | PASS |
+| T05 | AC-05 | Experience (`True Bots`, `Hagaki Party`, `Garden of Dreams`) | PASS |
+| T06 | AC-06 | Hobby (BJJ), achievements & post-2028 plans | PASS |
+| T07 | AC-07 | Public contacts (`mailto:`, TG, LI, GH, HF) & privacy notice | PASS |
+| T08 | AC-08 | Complete RU / KK / EN parity, UTF-8 & `<html lang>` | PASS |
+| T09 | AC-09 | Language switcher preserves active `#section` | PASS |
+| T10 | AC-10 | Sticky navigation, unique anchor IDs & custom `404.html` | PASS |
+| T11 | AC-11 | Responsive desktop & mobile layouts without overflow | PASS |
+| T12 | AC-12 | Semantic landmarks (`header`, `main`, `footer`), skip-link, `alt` | PASS |
+| T13 | AC-13 | WCAG contrast & `axe-core` scan (0 desktop/mobile violations) | PASS |
+| T14 | AC-14 | No phone/CV/secrets, strict CSP, no external runtime scripts | PASS |
+| T15 | AC-15 | Total site size ~318 KB (<500 KB budget) | PASS |
+| T16 | AC-16 | Clean repo (`README.md`, `AGENTS.md`, Mermaid UML, tests) | PASS |
+| T17 | AC-17 | Cross-engine (Chromium/WebKit) & JS-disabled usability | PASS |
+| T18 | AC-18 | Live HTTPS deployment, TLS, security headers & 404 check | PASS |

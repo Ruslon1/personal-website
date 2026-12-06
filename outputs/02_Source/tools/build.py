@@ -94,10 +94,10 @@ def render_about(data):
       </div></div>''')
 
 
-def course_list(items, with_links=False):
+def course_list(items):
     out = ''
     for item in items:
-        link = external(item['link'], item['link_label']) if with_links else ''
+        link = external(item['link'], item['link_label']) if 'link' in item else ''
         out += (f'<li class="course"><div class="course-head"><h4>{escape(item["name"])}</h4>'
                 f'<span class="tag">{escape(item["source"])}</span></div>'
                 f'<p>{escape(item["description"])}</p>{link}</li>')
@@ -115,7 +115,6 @@ def render_education(data):
             <h3>{escape(edu['school'])}</h3><p class="muted">{escape(edu['school_place'])}</p></article>
         </div>
         <div class="learning">
-          <h3 class="sub">{escape(edu['kbtu_title'])}</h3>{course_list(edu['kbtu_courses'], True)}
           <h3 class="sub">{escape(edu['external_title'])}</h3>{course_list(edu['courses'])}
         </div>
       </div>''')

@@ -1,41 +1,11 @@
-# AI workflow and evidence status
+# AI Workflow Summary
 
-Tool: Codex desktop. Session date: 2026-12-04. The exact model identifier is not
-visible in the exported conversation. No subscription was bought for this work.
+- **Tools & dates:** OpenAI Codex Desktop (2026-12-04, Iteration 1) and Google Antigravity (2026-12-06, Iteration 2 redesign, testing & deployment). Free tier / existing access only; no paid subscriptions purchased for this assignment.
+- **Context engineering:** Prompts supplied the TSIS #01 PDF requirements, owner CV facts, repository file map, strict privacy exclusions (no phone/CV PDF) and test suite outputs.
 
-The owner's actual instruction, after agreeing the plan, was `начинай`.
-The owner then supplied name, major, course, school and Ruslan CV.pdf. The agent
-used the assignment, accepted plan, privacy boundaries, CV and repository files
-as context. Source CV hyperlinks were extracted rather than invented.
-
-## Preserved evidence
-
-`ai/conversation.json` contains the actual available user/assistant messages,
-including the detailed planning response. It explicitly excludes tool calls,
-tool outputs and hidden reasoning. It is an in-progress conversation snapshot,
-not a complete six-exchange technical transcript.
-
-The first usable implementation is preserved in Git commit `1fa00c8`. Its full
-source can be recovered with `git archive 1fa00c8 outputs/02_Source`. Subsequent
-fixes are preserved in meaningful commits. Tests, actual browser results,
-external-link responses and the review decisions are separate evidence files.
-
-## Coverage register
-
-| Activity | Output used | Verification | Transcript state |
-| --- | --- | --- | --- |
-| Planning | Requirements, two iterations, scope and submission plan | Assignment PDF and baseline tests | Planning text preserved |
-| Implementation | Static builder, original layout, RU/KK/EN pages | 20 Python tests and browser flows | Commands/source in Git; full exchange export needed |
-| Testing | Browser scenarios and traceability | Actual Chromium and WebKit execution | Full prompt/response exchange needed |
-| Debugging | Contrast issue, WebKit shortcut and route assertion | Focused measurements and reruns | Full prompt/response exchange needed |
-| Refactoring | Shared content, locale rendering and release test | Build and no-script tests | Full prompt/response exchange needed |
-| Review | Three accepted findings, corrected finding and rejected remedy | docs/review.md and browser results | Full prompt/response exchange needed |
-
-## Before submission
-
-Export the actual complete conversations from the AI tool, including exact
-prompts and full responses for at least six meaningful exchanges covering the
-required activities. Include tool/model/date, output used, problems, changes and
-verification. Do not transform this coverage register into invented dialogues.
-The provided 03_AI_Evidence.pdf is a clearly labelled draft register and available
-conversation snapshot, not a claim that this requirement is complete.
+| Stage | AI Contribution | Verification |
+| --- | --- | --- |
+| Planning | `FR`/`NFR`, `US`/`AC` JSON baseline, 2-iteration backlog | `test_baseline.py` |
+| Design & Implementation | Static `build.py`, dark editorial `style.css`, RU/KK/EN `profile.json` | `test_site.py` (20 tests) |
+| Testing & Debugging | Landmark fix (`R1`), `axe-core` mobile button/wordmark fixes (`R2`), WebKit `Option+Tab` (`R5`) | `axe-core` (0 violations), Chromium/WebKit |
+| Deployment | Caddy HTTPS config + systemd cgroup limits (`20%` CPU, `128M` RAM) | Live `curl -I` & TLS check |

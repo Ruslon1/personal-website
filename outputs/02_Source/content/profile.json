@@ -101,13 +101,9 @@
         "school_label": "До университета",
         "school": "Школа №48",
         "school_place": "Караганда, Казахстан",
-        "kbtu_title": "Предметы в KBTU",
-        "kbtu_courses": [
-          {"name": "Software Engineering", "source": "KBTU · 2026", "description": "Требования, проектирование, тестирование и запуск. Практика: Smart Campus (задание 04) и этот сайт (TSIS 01).", "link": "https://github.com/Ruslon1/smart-campus", "link_label": "Smart Campus на GitHub"},
-          {"name": "ML System Design", "source": "KBTU · 2026", "description": "Проектирование ML-систем целиком: постановка задачи, данные, обучение, оценка, развёртывание и мониторинг.", "link": "https://github.com/Ruslon1/car-listing-visual-verification", "link_label": "Связанный проект"}
-        ],
         "external_title": "Дополнительное обучение и сертификаты",
         "courses": [
+          {"name": "ML System Design", "source": "KBTU · 2026", "description": "Проектирование ML-систем целиком: постановка задачи, данные, обучение, оценка, развёртывание и мониторинг.", "link": "https://github.com/Ruslon1/car-listing-visual-verification", "link_label": "Связанный проект"},
           {"name": "Natural Language Processing", "source": "girafe-ai / МФТИ · 2026", "description": "Классический NLP, эмбеддинги, Transformer-модели и LLM."},
           {"name": "Machine Learning", "source": "girafe-ai / МФТИ · 2025", "description": "Классическое машинное обучение и основы глубокого обучения."},
           {"name": "Architecture Unity Games", "source": "2023", "description": "Архитектура игровых проектов на Unity и C#."}
@@ -306,13 +302,9 @@
         "school_label": "Before university",
         "school": "School No. 48",
         "school_place": "Karaganda, Kazakhstan",
-        "kbtu_title": "KBTU subjects",
-        "kbtu_courses": [
-          {"name": "Software Engineering", "source": "KBTU · 2026", "description": "Requirements, design, testing and launch. Practice: Smart Campus (assignment 04) and this website (TSIS 01).", "link": "https://github.com/Ruslon1/smart-campus", "link_label": "Smart Campus on GitHub"},
-          {"name": "ML System Design", "source": "KBTU · 2026", "description": "Designing complete ML systems: problem framing, data, training, evaluation, deployment and monitoring.", "link": "https://github.com/Ruslon1/car-listing-visual-verification", "link_label": "Related project"}
-        ],
         "external_title": "Additional learning and certificates",
         "courses": [
+          {"name": "ML System Design", "source": "KBTU · 2026", "description": "Designing complete ML systems: problem framing, data, training, evaluation, deployment and monitoring.", "link": "https://github.com/Ruslon1/car-listing-visual-verification", "link_label": "Related project"},
           {"name": "Natural Language Processing", "source": "girafe-ai / MIPT · 2026", "description": "Classical NLP, embeddings, Transformer models and LLMs."},
           {"name": "Machine Learning", "source": "girafe-ai / MIPT · 2025", "description": "Classical machine learning and deep learning foundations."},
           {"name": "Architecture Unity Games", "source": "2023", "description": "Architecture of Unity game projects in C#."}
@@ -511,13 +503,9 @@
         "school_label": "Университетке дейін",
         "school": "№48 мектеп",
         "school_place": "Қарағанды, Қазақстан",
-        "kbtu_title": "ҚБТУ-дағы пәндер",
-        "kbtu_courses": [
-          {"name": "Software Engineering", "source": "ҚБТУ · 2026", "description": "Талаптар, жобалау, тестілеу және іске қосу. Тәжірибе: Smart Campus (04-тапсырма) және осы сайт (TSIS 01).", "link": "https://github.com/Ruslon1/smart-campus", "link_label": "Smart Campus — GitHub"},
-          {"name": "ML System Design", "source": "ҚБТУ · 2026", "description": "ML жүйелерін толық жобалау: мәселені қою, деректер, оқыту, бағалау, енгізу және мониторинг.", "link": "https://github.com/Ruslon1/car-listing-visual-verification", "link_label": "Байланысты жоба"}
-        ],
         "external_title": "Қосымша оқу және сертификаттар",
         "courses": [
+          {"name": "ML System Design", "source": "ҚБТУ · 2026", "description": "ML жүйелерін толық жобалау: мәселені қою, деректер, оқыту, бағалау, енгізу және мониторинг.", "link": "https://github.com/Ruslon1/car-listing-visual-verification", "link_label": "Байланысты жоба"},
           {"name": "Natural Language Processing", "source": "girafe-ai / МФТИ · 2026", "description": "Классикалық NLP, эмбеддингтер, Transformer модельдері және LLM."},
           {"name": "Machine Learning", "source": "girafe-ai / МФТИ · 2025", "description": "Классикалық машиналық оқыту және терең оқытудың негіздері."},
           {"name": "Architecture Unity Games", "source": "2023", "description": "Unity және C# тіліндегі ойын жобаларының архитектурасы."}
