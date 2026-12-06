@@ -4,7 +4,7 @@ LOCALES:
   - Russian: https://ruslan.5-222-75-218.sslip.io/
   - Kazakh:  https://ruslan.5-222-75-218.sslip.io/kk/
   - English: https://ruslan.5-222-75-218.sslip.io/en/
-FINAL RELEASE COMMIT: d44e727 (tag: v1.0.0)
+FINAL RELEASE COMMIT: bc834ee (tag: v1.0.0)
 LAUNCH DATE: 2026-12-06
 VIBE CODING PLATFORMS / AI TOOLS USED: OpenAI Codex Desktop & Google Antigravity
 TEST CREDENTIALS / LOGIN: Not required. Authentication is not implemented; all portfolio pages are public.
