@@ -121,6 +121,8 @@ class SiteTests(unittest.TestCase):
         for file in SITE.rglob('*'):
             if file.is_file():
                 self.assertNotEqual(file.suffix.lower(), '.pdf')
+                if file.suffix.lower() in ('.woff2', '.webp', '.png', '.jpg', '.jpeg', '.ico'):
+                    continue
                 text = file.read_text(encoding='utf-8')
                 self.assertNotRegex(text, r'\+7[\s(-]*\d{3}[\s)-]*\d{3}[\s-]*\d{2}[\s-]*\d{2}')
                 self.assertNotRegex(text, r'gh[pousr]_[A-Za-z0-9]{20,}|-----BEGIN .*PRIVATE KEY-----')
