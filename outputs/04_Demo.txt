@@ -4,11 +4,12 @@ LOCALES:
   - Russian: https://ruslan.5-222-75-218.sslip.io/
   - Kazakh:  https://ruslan.5-222-75-218.sslip.io/kk/
   - English: https://ruslan.5-222-75-218.sslip.io/en/
-FINAL RELEASE COMMIT: 575e3ca (tag: v1.0.0)
+SOURCE REPOSITORY (02_Source): https://github.com/Ruslon1/personal-website
+FINAL RELEASE COMMIT: 70e0d80 (tag: v1.0.0)
 LAUNCH DATE: 2026-12-06
 VIBE CODING PLATFORMS / AI TOOLS USED: OpenAI Codex Desktop & Google Antigravity
 TEST CREDENTIALS / LOGIN: Not required. Authentication is not implemented; all portfolio pages are public.
 KNOWN LIMITATIONS:
-  1. Hosted on a resource-limited Ubuntu VPS (Caddy with Let's Encrypt HTTPS, CPUQuota=20%, MemoryMax=128M); static site/ bundle (InfinityFree_upload.zip, ~320 KB) is 100% compatible with InfinityFree htdocs/ if a freedev.app subdomain is also required.
+  1. Hosted on a resource-limited Ubuntu VPS (Caddy with Let's Encrypt HTTPS, CPUQuota=20%, MemoryMax=128M); static site/ directory (~318 KB) is also 100% compatible with InfinityFree htdocs/ if a freedev.app subdomain is required.
   2. Static architecture has no server-side contact form by design to avoid collecting visitor personal data; contact uses direct mailto and public profile links.
-  3. Formal teacher checkpoint sign-offs and an external peer usability walkthrough remain to be logged during live demonstration.
+  3. Formal teacher checkpoint sign-offs remain to be logged during live demonstration.
