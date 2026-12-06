@@ -133,6 +133,7 @@ def main():
         ['Student', 'Ruslan Rakhimov — KBTU, BSc Information Systems, Year 3 (2024–2028)'],
         ['Course & Task', 'Software Engineering — TSIS #01 (Vibe-Coded Personal Website)'],
         ['Public HTTPS URL', 'https://ruslan.5-222-75-218.sslip.io/  (Locales: / , /kk/ , /en/)'],
+        ['GitHub Repository', 'https://github.com/Ruslon1/personal-website'],
         ['Stack & Size', f'Python 3 static builder, semantic HTML5, CSS Grid, progressive JS ({site_size:,} bytes total)'],
         ['AI Platforms', 'OpenAI Codex Desktop & Google Antigravity (free access; no paid subscriptions bought)'],
         ['Release Commit', f'{commit} (branch: main, tag: v1.0.0)'],

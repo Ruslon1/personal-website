@@ -1,55 +1,28 @@
-# Ruslan Rakhimov personal website
+# Ruslan Rakhimov — Personal Website (TSIS #01)
 
-Original three-language portfolio for Software Engineering TSIS 01. Static HTML
-is generated from one content file. The public site has no runtime dependencies,
-database, analytics or contact form and sets no cookies. The host may use its own
-technical cookies. Python 3.10+ is sufficient to build.
+Multilingual personal portfolio (`RU` / `KK` / `EN`) built for KBTU Software Engineering — Teacher-Supervised Individual Study #01.
 
-## Local development
+- **Live HTTPS URL:** https://ruslan.5-222-75-218.sslip.io/
+  - Russian: https://ruslan.5-222-75-218.sslip.io/
+  - Kazakh: https://ruslan.5-222-75-218.sslip.io/kk/
+  - English: https://ruslan.5-222-75-218.sslip.io/en/
+- **Complete Source & Docs (`02_Source`):** [`outputs/02_Source/`](outputs/02_Source/)
+  - Static generator & PDF builders: [`outputs/02_Source/tools/`](outputs/02_Source/tools/)
+  - Single localized data source: [`outputs/02_Source/content/profile.json`](outputs/02_Source/content/profile.json)
+  - Built static site: [`outputs/02_Source/site/`](outputs/02_Source/site/)
+  - Editable Mermaid UML & SVG wireframes: [`outputs/02_Source/docs/diagrams/`](outputs/02_Source/docs/diagrams/)
+  - Automated unit & site tests: [`outputs/02_Source/tests/`](outputs/02_Source/tests/)
+- **Submission Deliverables:** [`outputs/01_Report.pdf`](outputs/01_Report.pdf), [`outputs/03_AI_Evidence.pdf`](outputs/03_AI_Evidence.pdf), [`outputs/04_Demo.txt`](outputs/04_Demo.txt)
 
-Run commands from this directory:
+## Local Build & Tests
 
 ```sh
-python3 tools/build.py
+cd outputs/02_Source
+python3 tools/build.py --release
 python3 -m unittest discover -s tests -v
 python3 -m http.server 8765 --bind 127.0.0.1 --directory site
 ```
 
-Open http://127.0.0.1:8765/. Russian is the root page. English and Kazakh use
-`en/index.html` and `kk/index.html`. Language links retain the current section.
-The content and navigation work without JavaScript.
+## License & Attribution
 
-## Editing and release
-
-Edit `content/profile.json`, rebuild and test. Templates live in `tools/build.py`.
-CSS and progressive enhancements live in `site/assets/`. Generated HTML is
-committed so the website can be uploaded directly to InfinityFree.
-
-Before release, resolve every content question in `docs/content-review.md`, set
-the actual content approval flag and public HTTPS site_url in profile.json,
-and run `python3 tools/build.py --release`.
-Upload **only the contents of site/** into the hosting web root, usually
-`htdocs`. Do not upload CV, documentation, tests or source history.
-Enable HTTPS, test the hosted website and complete `../04_Demo.txt`.
-
-## Evidence and limitations
-
-See `docs/requirements.json`, `docs/testing.md`, `docs/checkpoints.md`,
-`docs/ai-workflow.md` and `docs/review.md`. Draft submission documents explicitly
-distinguish verified work from outstanding owner, teacher and hosting steps.
-The local repository has no remote until the owner chooses one.
-
-Optional browser tests use Playwright, installed separately for development.
-Run `node tools/browser-check.mjs http://127.0.0.1:8765 browser-results` after
-installing its Chromium and WebKit engines. These packages are never uploaded.
-PDF generation uses ReportLab and the documented macOS Arial font paths.
-Presentation generation uses the Codex-provided Artifact Tool runtime and
-finalizer environment variables specified at the end of its builder script.
-
-## License and attribution
-
-The layout, CSS, HTML templates and decorative SVG are original work produced
-with AI assistance for this project. No third-party code, fonts, photographs or
-icons are distributed. System fonts are used. Personal content and linked works
-remain owned by their respective owners. No redistribution license is granted
-to personal material. Sources and content decisions are in `docs/content-review.md`.
+HTML templates, original CSS (`style.css`), progressive JS (`app.js`), build scripts and SVG/WebP assets are original work created for this project (MIT License for source code; personal biographical content remains owned by Ruslan Rakhimov). Self-hosted variable fonts (`Inter` and `JetBrains Mono`) are distributed under the **SIL Open Font License 1.1**.
