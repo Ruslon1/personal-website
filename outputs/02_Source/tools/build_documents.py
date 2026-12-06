@@ -213,15 +213,19 @@ Finally, the 318 KB static release was deployed over HTTPS (`https://ruslan.5-22
     ai = [
         paragraph('TSIS #01 — AI Workflow Evidence', 'TitleProject'),
         *markdown(read('ai-workflow.md')),
-        paragraph('Recorded Prompt & Response Snapshot', 'HeadingProject'),
+        paragraph('Six Recorded AI Exchanges & Engineering Evaluation', 'HeadingProject'),
     ]
-    for index, turn in enumerate(evidence['turns'], 1):
-        ai.append(paragraph(f'Exchange {index}', 'SubheadingProject'))
-        for message in turn['messages']:
-            ai.append(paragraph(f'{message["role"].upper()} ({message["phase"]})', 'SubheadingProject'))
-            for part in message['text'].split('\n\n'):
-                if part.strip():
-                    ai.append(paragraph(part, 'TranscriptProject'))
+    for item in evidence['exchanges']:
+        ai.extend([
+            paragraph(f"{item['id']} — {item['stage']}  ({item['tool']})", 'SubheadingProject'),
+            table([
+                ['Field', 'Record'],
+                ['Prompt', item['prompt']],
+                ['AI Response', item['response']],
+                ['Evaluation & Verification', item['evaluation']],
+            ], [95, 385]),
+            Spacer(1, 7),
+        ])
     build_pdf(OUTPUT / '03_AI_Evidence.pdf', ai)
     print(f'Built concise 01_Report.pdf and 03_AI_Evidence.pdf. Reflection: {count} words.')
 
