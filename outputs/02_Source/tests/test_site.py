@@ -76,8 +76,10 @@ class SiteTests(unittest.TestCase):
 
     def test_T07_contact_and_privacy(self):
         for code, page in self.pages.items():
-            self.assertIn('mailto:' + self.content['common']['email'], [a.get('href') for a in page.select('a')])
-            self.assertIn(self.content['locales'][code]['contact']['privacy'], ''.join(page.text))
+            hrefs = [a.get('href') for a in page.select('a')]
+            self.assertIn('mailto:' + self.content['common']['email'], hrefs)
+            for link in self.content['common']['links'].values():
+                self.assertIn(link, hrefs)
 
     def test_T08_language_and_metadata(self):
         for code, page in self.pages.items():

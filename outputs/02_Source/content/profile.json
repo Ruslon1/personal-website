@@ -230,13 +230,11 @@
         "label": "07 · Контакты",
         "title": "Давайте\nна связи.",
         "text": "Для вопросов о проектах, стажировках и профессионального общения удобнее всего email или Telegram.",
-        "email": "Написать на email",
-        "privacy_title": "О приватности",
-        "privacy": "Сайт не собирает сообщения, не использует аналитику и не устанавливает cookies. Телефон и полное CV намеренно не публикуются. Внешние сервисы по ссылкам имеют собственные политики приватности."
+        "email": "Написать на email"
       },
       "footer": {
         "name": "Ruslan Rakhimov",
-        "built": "Статический сайт без трекеров · RU / KK / EN"
+        "built": "RU / KK / EN"
       }
     },
     "en": {
@@ -431,13 +429,11 @@
         "label": "07 · Contact",
         "title": "Let’s\nkeep in touch.",
         "text": "For questions about projects, internships and professional conversations, email or Telegram work best.",
-        "email": "Send an email",
-        "privacy_title": "Privacy",
-        "privacy": "This website does not collect messages, use analytics or set cookies. My phone number and full CV are intentionally not published. External services behind the links have their own privacy policies."
+        "email": "Send an email"
       },
       "footer": {
         "name": "Ruslan Rakhimov",
-        "built": "Static website without trackers · RU / KK / EN"
+        "built": "RU / KK / EN"
       }
     },
     "kk": {
@@ -632,13 +628,11 @@
         "label": "07 · Байланыс",
         "title": "Байланыста\nболайық.",
         "text": "Жобалар, тағылымдамалар және кәсіби қарым-қатынас бойынша email немесе Telegram арқылы жазған ыңғайлы.",
-        "email": "Email жіберу",
-        "privacy_title": "Құпиялық",
-        "privacy": "Сайт хабарламаларды жинамайды, аналитиканы қолданбайды және cookies орнатпайды. Телефон нөмірім мен толық түйіндемем әдейі жарияланбайды. Сілтемелердегі сыртқы сервистердің өз құпиялық саясаты бар."
+        "email": "Email жіберу"
       },
       "footer": {
         "name": "Ruslan Rakhimov",
-        "built": "Трекерсіз статикалық сайт · RU / KK / EN"
+        "built": "RU / KK / EN"
       }
     }
   }

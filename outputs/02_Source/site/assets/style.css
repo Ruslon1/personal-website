@@ -189,9 +189,6 @@ a:hover .arrow { transform: translate(2px, -2px); }
 .link-table { border-top: 1px solid var(--line); }
 .link-table li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
 .link-table .text-link { border: 0; font-size: 16px; }
-.privacy { margin-top: 32px; padding: 22px; border-radius: 12px; background: var(--bg-2); border: 1px dashed var(--line); }
-.privacy h3 { font-size: 15px; margin-bottom: 8px; }
-.privacy p { color: var(--muted); font-size: 14px; }
 
 /* Footer */
 .site-footer { padding: 36px 0; font-size: 14px; }

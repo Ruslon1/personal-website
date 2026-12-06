@@ -191,8 +191,7 @@ def render_contact(data, common):
     return section('contact', 'contact-section', f'''<div class="contact-grid">
       <div>{heading(contact, 'contact-title')}<p class="section-intro">{escape(contact['text'])}</p>
         <a class="email-link" href="mailto:{escape(common['email'])}" aria-label="{escape(contact['email'])}: {escape(common['email'])}">{escape(common['email'])}{ARROW}</a></div>
-      <div><ul class="link-table">{rows}</ul>
-        <div class="privacy"><h3>{escape(contact['privacy_title'])}</h3><p>{escape(contact['privacy'])}</p></div></div>
+      <div><ul class="link-table">{rows}</ul></div>
     </div>''')
 
 
